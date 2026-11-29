@@ -1,0 +1,4567 @@
+[
+  {
+    "word": "You",
+    "start": 0.0,
+    "end": 0.52
+  },
+  {
+    "word": "died,",
+    "start": 0.52,
+    "end": 0.88
+  },
+  {
+    "word": "then",
+    "start": 1.46,
+    "end": 1.7
+  },
+  {
+    "word": "you",
+    "start": 1.7,
+    "end": 1.86
+  },
+  {
+    "word": "wake",
+    "start": 1.86,
+    "end": 2.1
+  },
+  {
+    "word": "up",
+    "start": 2.1,
+    "end": 2.34
+  },
+  {
+    "word": "and",
+    "start": 2.34,
+    "end": 2.56
+  },
+  {
+    "word": "suddenly",
+    "start": 2.56,
+    "end": 3.02
+  },
+  {
+    "word": "you're",
+    "start": 3.02,
+    "end": 3.34
+  },
+  {
+    "word": "alive",
+    "start": 3.34,
+    "end": 3.58
+  },
+  {
+    "word": "again.",
+    "start": 3.58,
+    "end": 4.0
+  },
+  {
+    "word": "Everything",
+    "start": 4.48,
+    "end": 4.94
+  },
+  {
+    "word": "is",
+    "start": 4.94,
+    "end": 5.28
+  },
+  {
+    "word": "exactly",
+    "start": 5.28,
+    "end": 5.84
+  },
+  {
+    "word": "as",
+    "start": 5.84,
+    "end": 6.08
+  },
+  {
+    "word": "it",
+    "start": 6.08,
+    "end": 6.2
+  },
+  {
+    "word": "was",
+    "start": 6.2,
+    "end": 6.44
+  },
+  {
+    "word": "before.",
+    "start": 6.44,
+    "end": 6.92
+  },
+  {
+    "word": "However,",
+    "start": 7.52,
+    "end": 7.9
+  },
+  {
+    "word": "now",
+    "start": 8.34,
+    "end": 8.64
+  },
+  {
+    "word": "you",
+    "start": 8.64,
+    "end": 8.84
+  },
+  {
+    "word": "remember",
+    "start": 8.84,
+    "end": 9.2
+  },
+  {
+    "word": "how",
+    "start": 9.2,
+    "end": 9.58
+  },
+  {
+    "word": "it",
+    "start": 9.58,
+    "end": 9.76
+  },
+  {
+    "word": "all",
+    "start": 9.76,
+    "end": 9.96
+  },
+  {
+    "word": "ended.",
+    "start": 9.96,
+    "end": 10.44
+  },
+  {
+    "word": "On",
+    "start": 11.0,
+    "end": 11.16
+  },
+  {
+    "word": "the",
+    "start": 11.16,
+    "end": 11.3
+  },
+  {
+    "word": "surface",
+    "start": 11.3,
+    "end": 11.72
+  },
+  {
+    "word": "it",
+    "start": 11.72,
+    "end": 11.96
+  },
+  {
+    "word": "sounds",
+    "start": 11.96,
+    "end": 12.26
+  },
+  {
+    "word": "like",
+    "start": 12.26,
+    "end": 12.52
+  },
+  {
+    "word": "the",
+    "start": 12.52,
+    "end": 12.72
+  },
+  {
+    "word": "perfect",
+    "start": 12.72,
+    "end": 13.18
+  },
+  {
+    "word": "cheat",
+    "start": 13.18,
+    "end": 13.58
+  },
+  {
+    "word": "code.",
+    "start": 13.58,
+    "end": 13.96
+  },
+  {
+    "word": "Well,",
+    "start": 14.46,
+    "end": 14.76
+  },
+  {
+    "word": "it's",
+    "start": 15.06,
+    "end": 15.44
+  },
+  {
+    "word": "not",
+    "start": 15.44,
+    "end": 15.7
+  },
+  {
+    "word": "and",
+    "start": 15.7,
+    "end": 16.38
+  },
+  {
+    "word": "here's",
+    "start": 16.38,
+    "end": 16.9
+  },
+  {
+    "word": "why.",
+    "start": 16.9,
+    "end": 17.24
+  },
+  {
+    "word": "You",
+    "start": 17.82,
+    "end": 18.26
+  },
+  {
+    "word": "don't",
+    "start": 18.26,
+    "end": 18.56
+  },
+  {
+    "word": "get",
+    "start": 18.56,
+    "end": 18.66
+  },
+  {
+    "word": "to",
+    "start": 18.66,
+    "end": 18.82
+  },
+  {
+    "word": "choose",
+    "start": 18.82,
+    "end": 19.16
+  },
+  {
+    "word": "where",
+    "start": 19.16,
+    "end": 19.54
+  },
+  {
+    "word": "you",
+    "start": 19.54,
+    "end": 19.74
+  },
+  {
+    "word": "get",
+    "start": 19.74,
+    "end": 19.92
+  },
+  {
+    "word": "to",
+    "start": 19.92,
+    "end": 20.14
+  },
+  {
+    "word": "respawn",
+    "start": 20.14,
+    "end": 20.84
+  },
+  {
+    "word": "and",
+    "start": 20.84,
+    "end": 21.17
+  },
+  {
+    "word": "return",
+    "start": 21.72,
+    "end": 22.12
+  },
+  {
+    "word": "by",
+    "start": 22.12,
+    "end": 22.44
+  },
+  {
+    "word": "death",
+    "start": 22.44,
+    "end": 22.82
+  },
+  {
+    "word": "sends",
+    "start": 22.82,
+    "end": 23.18
+  },
+  {
+    "word": "you",
+    "start": 23.18,
+    "end": 23.4
+  },
+  {
+    "word": "back",
+    "start": 23.4,
+    "end": 23.66
+  },
+  {
+    "word": "to",
+    "start": 23.66,
+    "end": 23.88
+  },
+  {
+    "word": "a",
+    "start": 23.88,
+    "end": 24.12
+  },
+  {
+    "word": "predetermined",
+    "start": 24.12,
+    "end": 24.92
+  },
+  {
+    "word": "point",
+    "start": 24.92,
+    "end": 25.28
+  },
+  {
+    "word": "before",
+    "start": 25.28,
+    "end": 25.82
+  },
+  {
+    "word": "your",
+    "start": 25.82,
+    "end": 26.14
+  },
+  {
+    "word": "death",
+    "start": 26.14,
+    "end": 26.5
+  },
+  {
+    "word": "and",
+    "start": 26.5,
+    "end": 27.14
+  },
+  {
+    "word": "you",
+    "start": 27.14,
+    "end": 27.28
+  },
+  {
+    "word": "can't",
+    "start": 27.28,
+    "end": 27.7
+  },
+  {
+    "word": "pick",
+    "start": 27.7,
+    "end": 27.9
+  },
+  {
+    "word": "it",
+    "start": 27.9,
+    "end": 28.12
+  },
+  {
+    "word": "or",
+    "start": 28.12,
+    "end": 28.28
+  },
+  {
+    "word": "see",
+    "start": 28.28,
+    "end": 28.54
+  },
+  {
+    "word": "it",
+    "start": 28.54,
+    "end": 28.68
+  },
+  {
+    "word": "coming.",
+    "start": 28.68,
+    "end": 28.98
+  },
+  {
+    "word": "Additionally,",
+    "start": 29.9,
+    "end": 30.54
+  },
+  {
+    "word": "you",
+    "start": 31.1,
+    "end": 31.22
+  },
+  {
+    "word": "keep",
+    "start": 31.22,
+    "end": 31.48
+  },
+  {
+    "word": "the",
+    "start": 31.48,
+    "end": 31.66
+  },
+  {
+    "word": "memories",
+    "start": 31.66,
+    "end": 32.04
+  },
+  {
+    "word": "of",
+    "start": 32.04,
+    "end": 32.32
+  },
+  {
+    "word": "every",
+    "start": 32.32,
+    "end": 32.76
+  },
+  {
+    "word": "loop,",
+    "start": 32.76,
+    "end": 33.16
+  },
+  {
+    "word": "especially",
+    "start": 33.4,
+    "end": 34.0
+  },
+  {
+    "word": "the",
+    "start": 34.0,
+    "end": 34.28
+  },
+  {
+    "word": "agonizing",
+    "start": 34.28,
+    "end": 34.96
+  },
+  {
+    "word": "pain",
+    "start": 34.96,
+    "end": 35.46
+  },
+  {
+    "word": "and",
+    "start": 35.46,
+    "end": 35.72
+  },
+  {
+    "word": "the",
+    "start": 35.72,
+    "end": 35.84
+  },
+  {
+    "word": "fear",
+    "start": 35.84,
+    "end": 36.16
+  },
+  {
+    "word": "you",
+    "start": 36.16,
+    "end": 36.32
+  },
+  {
+    "word": "experience",
+    "start": 36.32,
+    "end": 36.94
+  },
+  {
+    "word": "before",
+    "start": 36.94,
+    "end": 37.34
+  },
+  {
+    "word": "kicking",
+    "start": 37.34,
+    "end": 37.76
+  },
+  {
+    "word": "the",
+    "start": 37.76,
+    "end": 38.06
+  },
+  {
+    "word": "bucket",
+    "start": 38.06,
+    "end": 38.38
+  },
+  {
+    "word": "early",
+    "start": 38.38,
+    "end": 38.8
+  },
+  {
+    "word": "on",
+    "start": 38.8,
+    "end": 39.14
+  },
+  {
+    "word": "and",
+    "start": 39.14,
+    "end": 39.46
+  },
+  {
+    "word": "you're",
+    "start": 40.04,
+    "end": 40.26
+  },
+  {
+    "word": "the",
+    "start": 40.26,
+    "end": 40.36
+  },
+  {
+    "word": "only",
+    "start": 40.36,
+    "end": 40.78
+  },
+  {
+    "word": "one",
+    "start": 40.78,
+    "end": 41.16
+  },
+  {
+    "word": "who",
+    "start": 41.16,
+    "end": 41.36
+  },
+  {
+    "word": "remembers",
+    "start": 41.36,
+    "end": 41.88
+  },
+  {
+    "word": "everything.",
+    "start": 41.88,
+    "end": 42.4
+  },
+  {
+    "word": "Plus,",
+    "start": 43.04,
+    "end": 43.4
+  },
+  {
+    "word": "you",
+    "start": 43.68,
+    "end": 43.8
+  },
+  {
+    "word": "can't",
+    "start": 43.8,
+    "end": 44.18
+  },
+  {
+    "word": "explain",
+    "start": 44.18,
+    "end": 44.58
+  },
+  {
+    "word": "it.",
+    "start": 44.58,
+    "end": 44.9
+  },
+  {
+    "word": "If",
+    "start": 45.26,
+    "end": 45.5
+  },
+  {
+    "word": "you",
+    "start": 45.5,
+    "end": 45.64
+  },
+  {
+    "word": "try",
+    "start": 45.64,
+    "end": 45.92
+  },
+  {
+    "word": "to",
+    "start": 45.92,
+    "end": 46.1
+  },
+  {
+    "word": "tell",
+    "start": 46.1,
+    "end": 46.32
+  },
+  {
+    "word": "anyone",
+    "start": 46.32,
+    "end": 46.72
+  },
+  {
+    "word": "the",
+    "start": 46.72,
+    "end": 47.14
+  },
+  {
+    "word": "witch",
+    "start": 47.14,
+    "end": 47.52
+  },
+  {
+    "word": "of",
+    "start": 47.52,
+    "end": 47.7
+  },
+  {
+    "word": "envy",
+    "start": 47.7,
+    "end": 48.16
+  },
+  {
+    "word": "stops",
+    "start": 48.16,
+    "end": 48.7
+  },
+  {
+    "word": "you",
+    "start": 48.7,
+    "end": 49.06
+  },
+  {
+    "word": "by",
+    "start": 49.06,
+    "end": 49.28
+  },
+  {
+    "word": "towing",
+    "start": 49.28,
+    "end": 49.78
+  },
+  {
+    "word": "with",
+    "start": 49.78,
+    "end": 50.02
+  },
+  {
+    "word": "your",
+    "start": 50.02,
+    "end": 50.16
+  },
+  {
+    "word": "heart",
+    "start": 50.16,
+    "end": 50.72
+  },
+  {
+    "word": "and",
+    "start": 50.72,
+    "end": 51.04
+  },
+  {
+    "word": "as",
+    "start": 51.66,
+    "end": 51.82
+  },
+  {
+    "word": "far",
+    "start": 51.82,
+    "end": 52.06
+  },
+  {
+    "word": "as",
+    "start": 52.06,
+    "end": 52.22
+  },
+  {
+    "word": "we",
+    "start": 52.22,
+    "end": 52.38
+  },
+  {
+    "word": "know",
+    "start": 52.38,
+    "end": 52.66
+  },
+  {
+    "word": "there's",
+    "start": 52.66,
+    "end": 53.22
+  },
+  {
+    "word": "no",
+    "start": 53.22,
+    "end": 53.42
+  },
+  {
+    "word": "limit",
+    "start": 53.42,
+    "end": 53.76
+  },
+  {
+    "word": "on",
+    "start": 53.76,
+    "end": 53.98
+  },
+  {
+    "word": "how",
+    "start": 53.98,
+    "end": 54.24
+  },
+  {
+    "word": "many",
+    "start": 54.24,
+    "end": 54.44
+  },
+  {
+    "word": "times",
+    "start": 54.44,
+    "end": 55.02
+  },
+  {
+    "word": "it",
+    "start": 55.02,
+    "end": 55.2
+  },
+  {
+    "word": "can",
+    "start": 55.2,
+    "end": 55.34
+  },
+  {
+    "word": "happen.",
+    "start": 55.34,
+    "end": 55.72
+  },
+  {
+    "word": "So",
+    "start": 55.72,
+    "end": 56.6
+  },
+  {
+    "word": "that's",
+    "start": 56.6,
+    "end": 57.0
+  },
+  {
+    "word": "the",
+    "start": 57.0,
+    "end": 57.14
+  },
+  {
+    "word": "deal.",
+    "start": 57.14,
+    "end": 57.46
+  },
+  {
+    "word": "Let",
+    "start": 58.16,
+    "end": 58.32
+  },
+  {
+    "word": "that",
+    "start": 58.32,
+    "end": 58.64
+  },
+  {
+    "word": "sink",
+    "start": 58.64,
+    "end": 58.96
+  },
+  {
+    "word": "in.",
+    "start": 58.96,
+    "end": 59.28
+  },
+  {
+    "word": "At",
+    "start": 60.0,
+    "end": 60.3
+  },
+  {
+    "word": "first",
+    "start": 60.3,
+    "end": 60.6
+  },
+  {
+    "word": "I'm",
+    "start": 60.6,
+    "end": 60.86
+  },
+  {
+    "word": "sure",
+    "start": 60.86,
+    "end": 61.1
+  },
+  {
+    "word": "you'll",
+    "start": 61.1,
+    "end": 61.36
+  },
+  {
+    "word": "feel",
+    "start": 61.36,
+    "end": 61.54
+  },
+  {
+    "word": "thrilled",
+    "start": 61.54,
+    "end": 62.08
+  },
+  {
+    "word": "about",
+    "start": 62.08,
+    "end": 62.38
+  },
+  {
+    "word": "having",
+    "start": 62.38,
+    "end": 62.74
+  },
+  {
+    "word": "this",
+    "start": 62.74,
+    "end": 62.92
+  },
+  {
+    "word": "ability.",
+    "start": 62.92,
+    "end": 63.28
+  },
+  {
+    "word": "Your",
+    "start": 63.98,
+    "end": 64.16
+  },
+  {
+    "word": "deaths",
+    "start": 64.16,
+    "end": 64.56
+  },
+  {
+    "word": "become",
+    "start": 64.56,
+    "end": 65.04
+  },
+  {
+    "word": "information.",
+    "start": 65.04,
+    "end": 65.36000000000001
+  },
+  {
+    "word": "Walk",
+    "start": 66.44,
+    "end": 66.74
+  },
+  {
+    "word": "into",
+    "start": 66.74,
+    "end": 67.02
+  },
+  {
+    "word": "a",
+    "start": 67.02,
+    "end": 67.2
+  },
+  {
+    "word": "situation,",
+    "start": 67.2,
+    "end": 67.54
+  },
+  {
+    "word": "die",
+    "start": 68.26,
+    "end": 68.58
+  },
+  {
+    "word": "and",
+    "start": 68.58,
+    "end": 69.26
+  },
+  {
+    "word": "now",
+    "start": 69.26,
+    "end": 69.56
+  },
+  {
+    "word": "you'll",
+    "start": 69.56,
+    "end": 69.84
+  },
+  {
+    "word": "know",
+    "start": 69.84,
+    "end": 70.1
+  },
+  {
+    "word": "who",
+    "start": 70.1,
+    "end": 70.38
+  },
+  {
+    "word": "attacks,",
+    "start": 70.38,
+    "end": 70.8
+  },
+  {
+    "word": "from",
+    "start": 71.3,
+    "end": 71.54
+  },
+  {
+    "word": "where",
+    "start": 71.54,
+    "end": 71.92
+  },
+  {
+    "word": "and",
+    "start": 71.92,
+    "end": 72.52
+  },
+  {
+    "word": "when.",
+    "start": 72.52,
+    "end": 72.8
+  },
+  {
+    "word": "Respawn,",
+    "start": 73.54,
+    "end": 74.18
+  },
+  {
+    "word": "take",
+    "start": 74.44,
+    "end": 74.62
+  },
+  {
+    "word": "a",
+    "start": 74.62,
+    "end": 74.82
+  },
+  {
+    "word": "different",
+    "start": 74.82,
+    "end": 75.1
+  },
+  {
+    "word": "route",
+    "start": 75.1,
+    "end": 75.48
+  },
+  {
+    "word": "and",
+    "start": 75.48,
+    "end": 75.92
+  },
+  {
+    "word": "try",
+    "start": 75.92,
+    "end": 76.2
+  },
+  {
+    "word": "again.",
+    "start": 76.2,
+    "end": 76.54
+  },
+  {
+    "word": "You",
+    "start": 77.2,
+    "end": 77.42
+  },
+  {
+    "word": "will",
+    "start": 77.42,
+    "end": 77.62
+  },
+  {
+    "word": "practically",
+    "start": 77.62,
+    "end": 78.1
+  },
+  {
+    "word": "be",
+    "start": 78.1,
+    "end": 78.44
+  },
+  {
+    "word": "immersed",
+    "start": 78.44,
+    "end": 78.94
+  },
+  {
+    "word": "in",
+    "start": 78.94,
+    "end": 79.32
+  },
+  {
+    "word": "an",
+    "start": 79.32,
+    "end": 79.44
+  },
+  {
+    "word": "experience",
+    "start": 79.44,
+    "end": 79.96
+  },
+  {
+    "word": "like",
+    "start": 79.96,
+    "end": 80.36
+  },
+  {
+    "word": "it's",
+    "start": 80.36,
+    "end": 80.54
+  },
+  {
+    "word": "a",
+    "start": 80.54,
+    "end": 80.62
+  },
+  {
+    "word": "video",
+    "start": 80.62,
+    "end": 80.94
+  },
+  {
+    "word": "game",
+    "start": 80.94,
+    "end": 81.34
+  },
+  {
+    "word": "where",
+    "start": 81.34,
+    "end": 81.54
+  },
+  {
+    "word": "the",
+    "start": 81.54,
+    "end": 81.68
+  },
+  {
+    "word": "world",
+    "start": 81.68,
+    "end": 82.1
+  },
+  {
+    "word": "is",
+    "start": 82.1,
+    "end": 82.32
+  },
+  {
+    "word": "the",
+    "start": 82.32,
+    "end": 82.46
+  },
+  {
+    "word": "level.",
+    "start": 82.46,
+    "end": 82.78
+  },
+  {
+    "word": "That's",
+    "start": 83.56,
+    "end": 84.12
+  },
+  {
+    "word": "how",
+    "start": 84.12,
+    "end": 84.22
+  },
+  {
+    "word": "Subaru",
+    "start": 84.22,
+    "end": 84.56
+  },
+  {
+    "word": "started",
+    "start": 84.56,
+    "end": 85.06
+  },
+  {
+    "word": "out.",
+    "start": 85.06,
+    "end": 85.36
+  },
+  {
+    "word": "In",
+    "start": 85.82,
+    "end": 86.0
+  },
+  {
+    "word": "the",
+    "start": 86.0,
+    "end": 86.1
+  },
+  {
+    "word": "first",
+    "start": 86.1,
+    "end": 86.36
+  },
+  {
+    "word": "episode,",
+    "start": 86.36,
+    "end": 86.88
+  },
+  {
+    "word": "he",
+    "start": 87.24,
+    "end": 87.38
+  },
+  {
+    "word": "lost",
+    "start": 87.38,
+    "end": 87.66
+  },
+  {
+    "word": "his",
+    "start": 87.66,
+    "end": 87.88
+  },
+  {
+    "word": "life",
+    "start": 87.88,
+    "end": 88.16
+  },
+  {
+    "word": "to",
+    "start": 88.16,
+    "end": 88.38
+  },
+  {
+    "word": "a",
+    "start": 88.38,
+    "end": 88.52
+  },
+  {
+    "word": "stomach",
+    "start": 88.52,
+    "end": 88.88
+  },
+  {
+    "word": "wound",
+    "start": 88.88,
+    "end": 89.24
+  },
+  {
+    "word": "in",
+    "start": 89.24,
+    "end": 89.48
+  },
+  {
+    "word": "a",
+    "start": 89.48,
+    "end": 89.64
+  },
+  {
+    "word": "dark",
+    "start": 89.64,
+    "end": 89.96
+  },
+  {
+    "word": "loot",
+    "start": 89.96,
+    "end": 90.24
+  },
+  {
+    "word": "house",
+    "start": 90.24,
+    "end": 90.66
+  },
+  {
+    "word": "and",
+    "start": 90.66,
+    "end": 91.36
+  },
+  {
+    "word": "then",
+    "start": 91.36,
+    "end": 91.5
+  },
+  {
+    "word": "he",
+    "start": 91.5,
+    "end": 91.64
+  },
+  {
+    "word": "wakes",
+    "start": 91.64,
+    "end": 91.88
+  },
+  {
+    "word": "up",
+    "start": 91.88,
+    "end": 92.16
+  },
+  {
+    "word": "and",
+    "start": 92.16,
+    "end": 92.34
+  },
+  {
+    "word": "starts",
+    "start": 92.34,
+    "end": 92.6
+  },
+  {
+    "word": "using",
+    "start": 92.6,
+    "end": 93.0
+  },
+  {
+    "word": "what",
+    "start": 93.0,
+    "end": 93.28
+  },
+  {
+    "word": "he",
+    "start": 93.28,
+    "end": 93.4
+  },
+  {
+    "word": "learned.",
+    "start": 93.4,
+    "end": 93.78
+  },
+  {
+    "word": "To",
+    "start": 94.58,
+    "end": 95.04
+  },
+  {
+    "word": "be",
+    "start": 95.04,
+    "end": 95.2
+  },
+  {
+    "word": "fair,",
+    "start": 95.2,
+    "end": 95.64
+  },
+  {
+    "word": "for",
+    "start": 96.04,
+    "end": 96.18
+  },
+  {
+    "word": "a",
+    "start": 96.18,
+    "end": 96.36
+  },
+  {
+    "word": "while",
+    "start": 96.36,
+    "end": 96.68
+  },
+  {
+    "word": "it'll",
+    "start": 96.68,
+    "end": 97.02
+  },
+  {
+    "word": "feel",
+    "start": 97.02,
+    "end": 97.32
+  },
+  {
+    "word": "like",
+    "start": 97.32,
+    "end": 97.58
+  },
+  {
+    "word": "a",
+    "start": 97.58,
+    "end": 97.72
+  },
+  {
+    "word": "superpower",
+    "start": 97.72,
+    "end": 98.32
+  },
+  {
+    "word": "rather",
+    "start": 98.32,
+    "end": 98.8
+  },
+  {
+    "word": "than",
+    "start": 98.8,
+    "end": 99.06
+  },
+  {
+    "word": "a",
+    "start": 99.06,
+    "end": 99.26
+  },
+  {
+    "word": "curse,",
+    "start": 99.26,
+    "end": 99.52
+  },
+  {
+    "word": "but",
+    "start": 99.76,
+    "end": 99.92
+  },
+  {
+    "word": "like",
+    "start": 99.92,
+    "end": 100.18
+  },
+  {
+    "word": "they",
+    "start": 100.18,
+    "end": 100.42
+  },
+  {
+    "word": "say,",
+    "start": 100.42,
+    "end": 100.74
+  },
+  {
+    "word": "good",
+    "start": 101.24,
+    "end": 101.38
+  },
+  {
+    "word": "things",
+    "start": 101.38,
+    "end": 101.76
+  },
+  {
+    "word": "tend",
+    "start": 101.76,
+    "end": 102.12
+  },
+  {
+    "word": "to",
+    "start": 102.12,
+    "end": 102.34
+  },
+  {
+    "word": "come",
+    "start": 102.34,
+    "end": 102.6
+  },
+  {
+    "word": "to",
+    "start": 102.6,
+    "end": 102.82
+  },
+  {
+    "word": "an",
+    "start": 102.82,
+    "end": 102.96
+  },
+  {
+    "word": "end.",
+    "start": 102.96,
+    "end": 103.26
+  },
+  {
+    "word": "Here's",
+    "start": 103.74,
+    "end": 104.26
+  },
+  {
+    "word": "the",
+    "start": 104.26,
+    "end": 104.4
+  },
+  {
+    "word": "first",
+    "start": 104.4,
+    "end": 104.64
+  },
+  {
+    "word": "problem.",
+    "start": 104.64,
+    "end": 105.14
+  },
+  {
+    "word": "Return",
+    "start": 105.74,
+    "end": 106.04
+  },
+  {
+    "word": "by",
+    "start": 106.04,
+    "end": 106.36
+  },
+  {
+    "word": "death",
+    "start": 106.36,
+    "end": 106.74
+  },
+  {
+    "word": "isn't",
+    "start": 106.74,
+    "end": 107.22
+  },
+  {
+    "word": "a",
+    "start": 107.22,
+    "end": 107.34
+  },
+  {
+    "word": "quicksave.",
+    "start": 107.34,
+    "end": 107.88
+  },
+  {
+    "word": "You",
+    "start": 108.4,
+    "end": 108.5
+  },
+  {
+    "word": "don't",
+    "start": 108.5,
+    "end": 108.82
+  },
+  {
+    "word": "get",
+    "start": 108.82,
+    "end": 108.94
+  },
+  {
+    "word": "to",
+    "start": 108.94,
+    "end": 109.12
+  },
+  {
+    "word": "pick",
+    "start": 109.12,
+    "end": 109.38
+  },
+  {
+    "word": "when",
+    "start": 109.38,
+    "end": 109.66
+  },
+  {
+    "word": "it",
+    "start": 109.66,
+    "end": 109.82
+  },
+  {
+    "word": "saves.",
+    "start": 109.82,
+    "end": 110.36
+  },
+  {
+    "word": "Sometimes",
+    "start": 111.2,
+    "end": 111.54
+  },
+  {
+    "word": "the",
+    "start": 111.54,
+    "end": 111.96
+  },
+  {
+    "word": "checkpoint",
+    "start": 111.96,
+    "end": 112.22
+  },
+  {
+    "word": "is",
+    "start": 112.22,
+    "end": 112.54
+  },
+  {
+    "word": "only",
+    "start": 112.54,
+    "end": 112.74
+  },
+  {
+    "word": "hours",
+    "start": 112.74,
+    "end": 113.22
+  },
+  {
+    "word": "after",
+    "start": 113.22,
+    "end": 113.58
+  },
+  {
+    "word": "a",
+    "start": 113.58,
+    "end": 113.74
+  },
+  {
+    "word": "disaster.",
+    "start": 113.74,
+    "end": 114.08
+  },
+  {
+    "word": "In",
+    "start": 114.68,
+    "end": 114.94
+  },
+  {
+    "word": "the",
+    "start": 114.94,
+    "end": 115.04
+  },
+  {
+    "word": "anime",
+    "start": 115.04,
+    "end": 115.44
+  },
+  {
+    "word": "that",
+    "start": 115.44,
+    "end": 115.8
+  },
+  {
+    "word": "sometimes",
+    "start": 115.8,
+    "end": 116.36
+  },
+  {
+    "word": "prevents",
+    "start": 116.36,
+    "end": 116.76
+  },
+  {
+    "word": "Subaru",
+    "start": 116.76,
+    "end": 117.2
+  },
+  {
+    "word": "from",
+    "start": 117.2,
+    "end": 117.6
+  },
+  {
+    "word": "saving",
+    "start": 117.6,
+    "end": 117.98
+  },
+  {
+    "word": "his",
+    "start": 117.98,
+    "end": 118.18
+  },
+  {
+    "word": "friends.",
+    "start": 118.18,
+    "end": 118.56
+  },
+  {
+    "word": "And",
+    "start": 119.42,
+    "end": 119.62
+  },
+  {
+    "word": "it",
+    "start": 119.62,
+    "end": 119.74
+  },
+  {
+    "word": "gets",
+    "start": 119.74,
+    "end": 119.9
+  },
+  {
+    "word": "even",
+    "start": 119.9,
+    "end": 120.18
+  },
+  {
+    "word": "worse.",
+    "start": 120.18,
+    "end": 120.48
+  },
+  {
+    "word": "In",
+    "start": 121.14,
+    "end": 121.26
+  },
+  {
+    "word": "arc",
+    "start": 121.26,
+    "end": 121.42
+  },
+  {
+    "word": "7,",
+    "start": 121.42,
+    "end": 121.82
+  },
+  {
+    "word": "when",
+    "start": 122.18,
+    "end": 122.28
+  },
+  {
+    "word": "his",
+    "start": 122.28,
+    "end": 122.46
+  },
+  {
+    "word": "connection",
+    "start": 122.46,
+    "end": 122.86
+  },
+  {
+    "word": "to",
+    "start": 122.86,
+    "end": 123.16
+  },
+  {
+    "word": "the",
+    "start": 123.16,
+    "end": 123.26
+  },
+  {
+    "word": "witch",
+    "start": 123.26,
+    "end": 123.5
+  },
+  {
+    "word": "is",
+    "start": 123.5,
+    "end": 123.7
+  },
+  {
+    "word": "cut,",
+    "start": 123.7,
+    "end": 124.04
+  },
+  {
+    "word": "his",
+    "start": 124.5,
+    "end": 124.64
+  },
+  {
+    "word": "save",
+    "start": 124.64,
+    "end": 125.04
+  },
+  {
+    "word": "points",
+    "start": 125.04,
+    "end": 125.32
+  },
+  {
+    "word": "become",
+    "start": 125.32,
+    "end": 125.76
+  },
+  {
+    "word": "erratic",
+    "start": 125.76,
+    "end": 126.3
+  },
+  {
+    "word": "and",
+    "start": 126.3,
+    "end": 126.66
+  },
+  {
+    "word": "shrink",
+    "start": 126.66,
+    "end": 127.06
+  },
+  {
+    "word": "with",
+    "start": 127.06,
+    "end": 127.42
+  },
+  {
+    "word": "every",
+    "start": 127.42,
+    "end": 127.74
+  },
+  {
+    "word": "reset.",
+    "start": 127.74,
+    "end": 128.24
+  },
+  {
+    "word": "Now",
+    "start": 128.98,
+    "end": 129.32
+  },
+  {
+    "word": "think",
+    "start": 129.32,
+    "end": 129.58
+  },
+  {
+    "word": "about",
+    "start": 129.58,
+    "end": 129.86
+  },
+  {
+    "word": "what",
+    "start": 129.86,
+    "end": 130.08
+  },
+  {
+    "word": "you",
+    "start": 130.08,
+    "end": 130.3
+  },
+  {
+    "word": "do.",
+    "start": 130.3,
+    "end": 130.56
+  },
+  {
+    "word": "You",
+    "start": 131.24,
+    "end": 131.42
+  },
+  {
+    "word": "can't",
+    "start": 131.42,
+    "end": 131.76
+  },
+  {
+    "word": "just",
+    "start": 131.76,
+    "end": 131.94
+  },
+  {
+    "word": "retry",
+    "start": 131.94,
+    "end": 132.52
+  },
+  {
+    "word": "a",
+    "start": 132.52,
+    "end": 132.74
+  },
+  {
+    "word": "test",
+    "start": 132.74,
+    "end": 133.08
+  },
+  {
+    "word": "until",
+    "start": 133.08,
+    "end": 133.4
+  },
+  {
+    "word": "you",
+    "start": 133.4,
+    "end": 133.62
+  },
+  {
+    "word": "pass.",
+    "start": 133.62,
+    "end": 133.96
+  },
+  {
+    "word": "You're",
+    "start": 134.62,
+    "end": 134.86
+  },
+  {
+    "word": "practically",
+    "start": 134.86,
+    "end": 135.32
+  },
+  {
+    "word": "stuck",
+    "start": 135.32,
+    "end": 135.82
+  },
+  {
+    "word": "with",
+    "start": 135.82,
+    "end": 136.14
+  },
+  {
+    "word": "whatever",
+    "start": 136.14,
+    "end": 136.48
+  },
+  {
+    "word": "time",
+    "start": 136.48,
+    "end": 137.06
+  },
+  {
+    "word": "it",
+    "start": 137.06,
+    "end": 137.28
+  },
+  {
+    "word": "gives",
+    "start": 137.28,
+    "end": 137.52
+  },
+  {
+    "word": "you.",
+    "start": 137.52,
+    "end": 137.78
+  },
+  {
+    "word": "And",
+    "start": 138.52,
+    "end": 138.84
+  },
+  {
+    "word": "here's",
+    "start": 138.84,
+    "end": 139.24
+  },
+  {
+    "word": "a",
+    "start": 139.24,
+    "end": 139.38
+  },
+  {
+    "word": "question",
+    "start": 139.38,
+    "end": 139.68
+  },
+  {
+    "word": "the",
+    "start": 139.68,
+    "end": 139.9
+  },
+  {
+    "word": "anime",
+    "start": 139.9,
+    "end": 140.32
+  },
+  {
+    "word": "doesn't",
+    "start": 140.32,
+    "end": 140.84
+  },
+  {
+    "word": "answer",
+    "start": 140.84,
+    "end": 141.28
+  },
+  {
+    "word": "for",
+    "start": 141.28,
+    "end": 141.54
+  },
+  {
+    "word": "us.",
+    "start": 141.54,
+    "end": 141.76
+  },
+  {
+    "word": "If",
+    "start": 142.34,
+    "end": 142.54
+  },
+  {
+    "word": "your",
+    "start": 142.54,
+    "end": 142.72
+  },
+  {
+    "word": "body",
+    "start": 142.72,
+    "end": 143.06
+  },
+  {
+    "word": "resets",
+    "start": 143.06,
+    "end": 143.56
+  },
+  {
+    "word": "to",
+    "start": 143.56,
+    "end": 143.8
+  },
+  {
+    "word": "the",
+    "start": 143.8,
+    "end": 143.92
+  },
+  {
+    "word": "checkpoint,",
+    "start": 143.92,
+    "end": 144.4
+  },
+  {
+    "word": "does",
+    "start": 144.96,
+    "end": 145.2
+  },
+  {
+    "word": "his",
+    "start": 145.2,
+    "end": 145.44
+  },
+  {
+    "word": "training",
+    "start": 145.44,
+    "end": 145.94
+  },
+  {
+    "word": "even",
+    "start": 145.94,
+    "end": 146.4
+  },
+  {
+    "word": "help?",
+    "start": 146.4,
+    "end": 146.8
+  },
+  {
+    "word": "My",
+    "start": 147.46,
+    "end": 147.8
+  },
+  {
+    "word": "guess",
+    "start": 147.8,
+    "end": 148.12
+  },
+  {
+    "word": "is",
+    "start": 148.12,
+    "end": 148.36
+  },
+  {
+    "word": "that",
+    "start": 148.36,
+    "end": 148.54
+  },
+  {
+    "word": "you'd",
+    "start": 148.54,
+    "end": 148.76
+  },
+  {
+    "word": "keep",
+    "start": 148.76,
+    "end": 149.0
+  },
+  {
+    "word": "the",
+    "start": 149.0,
+    "end": 149.24
+  },
+  {
+    "word": "knowledge",
+    "start": 149.24,
+    "end": 149.7
+  },
+  {
+    "word": "but",
+    "start": 149.7,
+    "end": 149.92
+  },
+  {
+    "word": "lose",
+    "start": 149.92,
+    "end": 150.28
+  },
+  {
+    "word": "the",
+    "start": 150.28,
+    "end": 150.52
+  },
+  {
+    "word": "muscle.",
+    "start": 150.52,
+    "end": 150.86
+  },
+  {
+    "word": "That's",
+    "start": 151.5,
+    "end": 151.94
+  },
+  {
+    "word": "my",
+    "start": 151.94,
+    "end": 152.14
+  },
+  {
+    "word": "assumption,",
+    "start": 152.14,
+    "end": 152.6
+  },
+  {
+    "word": "not",
+    "start": 153.02,
+    "end": 153.2
+  },
+  {
+    "word": "Canon.",
+    "start": 153.2,
+    "end": 153.64
+  },
+  {
+    "word": "Maybe",
+    "start": 154.14,
+    "end": 154.46
+  },
+  {
+    "word": "that's",
+    "start": 154.46,
+    "end": 155.0
+  },
+  {
+    "word": "why",
+    "start": 155.0,
+    "end": 155.22
+  },
+  {
+    "word": "he's",
+    "start": 155.22,
+    "end": 155.7
+  },
+  {
+    "word": "so",
+    "start": 155.7,
+    "end": 155.86
+  },
+  {
+    "word": "weak.",
+    "start": 155.86,
+    "end": 156.2
+  },
+  {
+    "word": "Now",
+    "start": 156.98,
+    "end": 157.28
+  },
+  {
+    "word": "the",
+    "start": 157.28,
+    "end": 157.42
+  },
+  {
+    "word": "part",
+    "start": 157.42,
+    "end": 157.64
+  },
+  {
+    "word": "I'm",
+    "start": 157.64,
+    "end": 157.82
+  },
+  {
+    "word": "pretty",
+    "start": 157.82,
+    "end": 158.04
+  },
+  {
+    "word": "sure",
+    "start": 158.04,
+    "end": 158.3
+  },
+  {
+    "word": "will",
+    "start": 158.3,
+    "end": 158.48
+  },
+  {
+    "word": "all",
+    "start": 158.48,
+    "end": 158.78
+  },
+  {
+    "word": "fear",
+    "start": 158.78,
+    "end": 159.06
+  },
+  {
+    "word": "the",
+    "start": 159.06,
+    "end": 159.22
+  },
+  {
+    "word": "most,",
+    "start": 159.22,
+    "end": 159.56
+  },
+  {
+    "word": "the",
+    "start": 159.98,
+    "end": 160.1
+  },
+  {
+    "word": "fact",
+    "start": 160.1,
+    "end": 160.5
+  },
+  {
+    "word": "that",
+    "start": 160.5,
+    "end": 160.76
+  },
+  {
+    "word": "every",
+    "start": 160.76,
+    "end": 161.22
+  },
+  {
+    "word": "death",
+    "start": 161.22,
+    "end": 161.7
+  },
+  {
+    "word": "hurts.",
+    "start": 161.7,
+    "end": 162.22
+  },
+  {
+    "word": "Subaru",
+    "start": 163.0,
+    "end": 163.34
+  },
+  {
+    "word": "feels",
+    "start": 163.34,
+    "end": 163.88
+  },
+  {
+    "word": "real",
+    "start": 163.88,
+    "end": 164.4
+  },
+  {
+    "word": "excruciating",
+    "start": 164.4,
+    "end": 165.4
+  },
+  {
+    "word": "pain",
+    "start": 165.4,
+    "end": 165.84
+  },
+  {
+    "word": "with",
+    "start": 165.84,
+    "end": 166.12
+  },
+  {
+    "word": "each",
+    "start": 166.12,
+    "end": 166.32
+  },
+  {
+    "word": "reset,",
+    "start": 166.32,
+    "end": 166.72
+  },
+  {
+    "word": "and",
+    "start": 166.92,
+    "end": 167.38
+  },
+  {
+    "word": "the",
+    "start": 167.38,
+    "end": 167.48
+  },
+  {
+    "word": "moment",
+    "start": 167.48,
+    "end": 167.78
+  },
+  {
+    "word": "of",
+    "start": 167.78,
+    "end": 167.98
+  },
+  {
+    "word": "coming",
+    "start": 167.98,
+    "end": 168.24
+  },
+  {
+    "word": "back",
+    "start": 168.24,
+    "end": 168.62
+  },
+  {
+    "word": "feels",
+    "start": 168.62,
+    "end": 169.0
+  },
+  {
+    "word": "like",
+    "start": 169.0,
+    "end": 169.28
+  },
+  {
+    "word": "a",
+    "start": 169.28,
+    "end": 169.42
+  },
+  {
+    "word": "sudden",
+    "start": 169.42,
+    "end": 169.72
+  },
+  {
+    "word": "camera",
+    "start": 169.72,
+    "end": 170.36
+  },
+  {
+    "word": "angle",
+    "start": 170.36,
+    "end": 170.72
+  },
+  {
+    "word": "switch,",
+    "start": 170.72,
+    "end": 171.08
+  },
+  {
+    "word": "which",
+    "start": 171.48,
+    "end": 171.76
+  },
+  {
+    "word": "tends",
+    "start": 171.76,
+    "end": 172.08
+  },
+  {
+    "word": "to",
+    "start": 172.08,
+    "end": 172.4
+  },
+  {
+    "word": "leave",
+    "start": 172.4,
+    "end": 172.64
+  },
+  {
+    "word": "him",
+    "start": 172.64,
+    "end": 172.82
+  },
+  {
+    "word": "dizzy",
+    "start": 172.82,
+    "end": 173.24
+  },
+  {
+    "word": "and",
+    "start": 173.24,
+    "end": 173.52
+  },
+  {
+    "word": "confused.",
+    "start": 173.52,
+    "end": 174.04
+  },
+  {
+    "word": "So",
+    "start": 174.88,
+    "end": 175.12
+  },
+  {
+    "word": "how",
+    "start": 175.12,
+    "end": 175.36
+  },
+  {
+    "word": "would",
+    "start": 175.36,
+    "end": 175.54
+  },
+  {
+    "word": "your",
+    "start": 175.54,
+    "end": 175.72
+  },
+  {
+    "word": "brain",
+    "start": 175.72,
+    "end": 176.14
+  },
+  {
+    "word": "react",
+    "start": 176.14,
+    "end": 176.46
+  },
+  {
+    "word": "to",
+    "start": 176.46,
+    "end": 176.7
+  },
+  {
+    "word": "this?",
+    "start": 176.7,
+    "end": 176.88
+  },
+  {
+    "word": "Let's",
+    "start": 177.36,
+    "end": 177.6
+  },
+  {
+    "word": "use",
+    "start": 177.6,
+    "end": 177.74
+  },
+  {
+    "word": "real",
+    "start": 177.74,
+    "end": 178.12
+  },
+  {
+    "word": "psychology.",
+    "start": 178.12,
+    "end": 178.78
+  },
+  {
+    "word": "People",
+    "start": 179.42,
+    "end": 179.72
+  },
+  {
+    "word": "who",
+    "start": 179.72,
+    "end": 179.94
+  },
+  {
+    "word": "go",
+    "start": 179.94,
+    "end": 180.12
+  },
+  {
+    "word": "through",
+    "start": 180.12,
+    "end": 180.34
+  },
+  {
+    "word": "traumatic",
+    "start": 180.34,
+    "end": 180.74
+  },
+  {
+    "word": "events",
+    "start": 180.74,
+    "end": 181.26
+  },
+  {
+    "word": "can",
+    "start": 181.26,
+    "end": 181.5
+  },
+  {
+    "word": "develop",
+    "start": 181.5,
+    "end": 181.8
+  },
+  {
+    "word": "PTSD,",
+    "start": 181.8,
+    "end": 182.46
+  },
+  {
+    "word": "which",
+    "start": 183.32,
+    "end": 183.56
+  },
+  {
+    "word": "has",
+    "start": 183.56,
+    "end": 183.76
+  },
+  {
+    "word": "four",
+    "start": 183.76,
+    "end": 184.06
+  },
+  {
+    "word": "main",
+    "start": 184.06,
+    "end": 184.4
+  },
+  {
+    "word": "types",
+    "start": 184.4,
+    "end": 184.74
+  },
+  {
+    "word": "of",
+    "start": 184.74,
+    "end": 185.0
+  },
+  {
+    "word": "symptoms",
+    "start": 185.0,
+    "end": 185.38
+  },
+  {
+    "word": "such",
+    "start": 185.38,
+    "end": 185.8
+  },
+  {
+    "word": "as",
+    "start": 185.8,
+    "end": 185.94
+  },
+  {
+    "word": "unwanted",
+    "start": 185.94,
+    "end": 186.42
+  },
+  {
+    "word": "memories,",
+    "start": 186.42,
+    "end": 187.02
+  },
+  {
+    "word": "flashbacks,",
+    "start": 187.4,
+    "end": 187.94
+  },
+  {
+    "word": "nightmares,",
+    "start": 188.38,
+    "end": 188.72
+  },
+  {
+    "word": "and",
+    "start": 189.1,
+    "end": 189.18
+  },
+  {
+    "word": "avoiding",
+    "start": 189.18,
+    "end": 189.54
+  },
+  {
+    "word": "anything",
+    "start": 189.54,
+    "end": 190.14
+  },
+  {
+    "word": "that",
+    "start": 190.14,
+    "end": 190.48
+  },
+  {
+    "word": "drags",
+    "start": 190.48,
+    "end": 190.92
+  },
+  {
+    "word": "your",
+    "start": 190.92,
+    "end": 191.02
+  },
+  {
+    "word": "memories.",
+    "start": 191.02,
+    "end": 191.42
+  },
+  {
+    "word": "A",
+    "start": 191.86,
+    "end": 192.22
+  },
+  {
+    "word": "constant",
+    "start": 192.22,
+    "end": 192.72
+  },
+  {
+    "word": "feeling",
+    "start": 192.72,
+    "end": 193.22
+  },
+  {
+    "word": "of",
+    "start": 193.22,
+    "end": 193.46
+  },
+  {
+    "word": "being",
+    "start": 193.46,
+    "end": 193.76
+  },
+  {
+    "word": "on",
+    "start": 193.76,
+    "end": 194.02
+  },
+  {
+    "word": "guard,",
+    "start": 194.02,
+    "end": 194.48
+  },
+  {
+    "word": "jumpy,",
+    "start": 194.84,
+    "end": 195.42
+  },
+  {
+    "word": "unable",
+    "start": 195.72,
+    "end": 195.98
+  },
+  {
+    "word": "to",
+    "start": 195.98,
+    "end": 196.32
+  },
+  {
+    "word": "sleep,",
+    "start": 196.32,
+    "end": 196.68
+  },
+  {
+    "word": "and",
+    "start": 197.2,
+    "end": 197.34
+  },
+  {
+    "word": "continuously",
+    "start": 197.34,
+    "end": 197.96
+  },
+  {
+    "word": "being",
+    "start": 197.96,
+    "end": 198.54
+  },
+  {
+    "word": "in",
+    "start": 198.54,
+    "end": 198.78
+  },
+  {
+    "word": "a",
+    "start": 198.78,
+    "end": 198.88
+  },
+  {
+    "word": "negative",
+    "start": 198.88,
+    "end": 199.22
+  },
+  {
+    "word": "mood",
+    "start": 199.22,
+    "end": 199.9
+  },
+  {
+    "word": "with",
+    "start": 199.9,
+    "end": 200.3
+  },
+  {
+    "word": "fear,",
+    "start": 200.3,
+    "end": 200.84
+  },
+  {
+    "word": "guilt,",
+    "start": 201.16,
+    "end": 201.48
+  },
+  {
+    "word": "and",
+    "start": 201.88,
+    "end": 201.96
+  },
+  {
+    "word": "shame.",
+    "start": 201.96,
+    "end": 202.36
+  },
+  {
+    "word": "Most",
+    "start": 203.46,
+    "end": 203.68
+  },
+  {
+    "word": "people",
+    "start": 203.68,
+    "end": 204.12
+  },
+  {
+    "word": "who",
+    "start": 204.12,
+    "end": 204.38
+  },
+  {
+    "word": "go",
+    "start": 204.38,
+    "end": 204.54
+  },
+  {
+    "word": "through",
+    "start": 204.54,
+    "end": 204.78
+  },
+  {
+    "word": "trauma",
+    "start": 204.78,
+    "end": 205.18
+  },
+  {
+    "word": "don't",
+    "start": 205.18,
+    "end": 205.6
+  },
+  {
+    "word": "develop",
+    "start": 205.6,
+    "end": 205.96
+  },
+  {
+    "word": "PTSD,",
+    "start": 205.96,
+    "end": 206.5
+  },
+  {
+    "word": "but",
+    "start": 207.28,
+    "end": 207.5
+  },
+  {
+    "word": "people",
+    "start": 207.5,
+    "end": 207.84
+  },
+  {
+    "word": "who",
+    "start": 207.84,
+    "end": 208.1
+  },
+  {
+    "word": "face",
+    "start": 208.1,
+    "end": 208.4
+  },
+  {
+    "word": "repeated",
+    "start": 208.4,
+    "end": 208.94
+  },
+  {
+    "word": "trauma",
+    "start": 208.94,
+    "end": 209.4
+  },
+  {
+    "word": "are",
+    "start": 209.4,
+    "end": 209.7
+  },
+  {
+    "word": "literally",
+    "start": 209.7,
+    "end": 210.22
+  },
+  {
+    "word": "at",
+    "start": 210.22,
+    "end": 210.54
+  },
+  {
+    "word": "higher",
+    "start": 210.54,
+    "end": 210.92
+  },
+  {
+    "word": "risk.",
+    "start": 210.92,
+    "end": 211.4
+  },
+  {
+    "word": "Subaru",
+    "start": 212.26,
+    "end": 212.68
+  },
+  {
+    "word": "is",
+    "start": 212.68,
+    "end": 213.06
+  },
+  {
+    "word": "not",
+    "start": 213.06,
+    "end": 213.22
+  },
+  {
+    "word": "diagnosed",
+    "start": 213.22,
+    "end": 213.72
+  },
+  {
+    "word": "in",
+    "start": 213.72,
+    "end": 214.04
+  },
+  {
+    "word": "the",
+    "start": 214.04,
+    "end": 214.16
+  },
+  {
+    "word": "anime,",
+    "start": 214.16,
+    "end": 214.44
+  },
+  {
+    "word": "and",
+    "start": 214.8,
+    "end": 215.0
+  },
+  {
+    "word": "we're",
+    "start": 215.0,
+    "end": 215.14
+  },
+  {
+    "word": "using",
+    "start": 215.14,
+    "end": 215.42
+  },
+  {
+    "word": "real",
+    "start": 215.42,
+    "end": 215.78
+  },
+  {
+    "word": "symptoms",
+    "start": 215.78,
+    "end": 216.26
+  },
+  {
+    "word": "as",
+    "start": 216.26,
+    "end": 216.54
+  },
+  {
+    "word": "an",
+    "start": 216.54,
+    "end": 216.66
+  },
+  {
+    "word": "analogy.",
+    "start": 216.66,
+    "end": 217.08
+  },
+  {
+    "word": "But",
+    "start": 217.08,
+    "end": 217.84
+  },
+  {
+    "word": "imagine",
+    "start": 217.84,
+    "end": 218.32
+  },
+  {
+    "word": "dying",
+    "start": 218.32,
+    "end": 218.78
+  },
+  {
+    "word": "more",
+    "start": 218.78,
+    "end": 219.08
+  },
+  {
+    "word": "than",
+    "start": 219.08,
+    "end": 219.28
+  },
+  {
+    "word": "20",
+    "start": 219.28,
+    "end": 219.72
+  },
+  {
+    "word": "times?",
+    "start": 219.72,
+    "end": 220.22
+  },
+  {
+    "word": "You",
+    "start": 220.78,
+    "end": 220.96
+  },
+  {
+    "word": "likely",
+    "start": 220.96,
+    "end": 221.26
+  },
+  {
+    "word": "won't",
+    "start": 221.26,
+    "end": 221.64
+  },
+  {
+    "word": "be",
+    "start": 221.64,
+    "end": 221.74
+  },
+  {
+    "word": "fearless",
+    "start": 221.74,
+    "end": 222.16
+  },
+  {
+    "word": "after",
+    "start": 222.16,
+    "end": 222.48
+  },
+  {
+    "word": "the",
+    "start": 222.48,
+    "end": 222.68
+  },
+  {
+    "word": "fourth",
+    "start": 222.68,
+    "end": 223.02
+  },
+  {
+    "word": "or",
+    "start": 223.02,
+    "end": 223.22
+  },
+  {
+    "word": "fifth",
+    "start": 223.22,
+    "end": 223.48
+  },
+  {
+    "word": "death,",
+    "start": 223.48,
+    "end": 223.92
+  },
+  {
+    "word": "plus",
+    "start": 224.24,
+    "end": 224.46
+  },
+  {
+    "word": "you'll",
+    "start": 224.46,
+    "end": 224.78
+  },
+  {
+    "word": "certainly",
+    "start": 224.78,
+    "end": 225.22
+  },
+  {
+    "word": "be",
+    "start": 225.22,
+    "end": 225.44
+  },
+  {
+    "word": "afraid",
+    "start": 225.44,
+    "end": 225.82
+  },
+  {
+    "word": "of",
+    "start": 225.82,
+    "end": 226.1
+  },
+  {
+    "word": "the",
+    "start": 226.1,
+    "end": 226.18
+  },
+  {
+    "word": "moment",
+    "start": 226.18,
+    "end": 226.46
+  },
+  {
+    "word": "itself.",
+    "start": 226.46,
+    "end": 226.88
+  },
+  {
+    "word": "Then",
+    "start": 227.6,
+    "end": 227.92
+  },
+  {
+    "word": "here",
+    "start": 227.92,
+    "end": 228.28
+  },
+  {
+    "word": "comes",
+    "start": 228.28,
+    "end": 228.74
+  },
+  {
+    "word": "the",
+    "start": 228.74,
+    "end": 228.98
+  },
+  {
+    "word": "loneliness.",
+    "start": 228.98,
+    "end": 229.34
+  },
+  {
+    "word": "Since",
+    "start": 230.2,
+    "end": 230.52
+  },
+  {
+    "word": "you",
+    "start": 230.52,
+    "end": 230.74
+  },
+  {
+    "word": "won't",
+    "start": 230.74,
+    "end": 230.98
+  },
+  {
+    "word": "be",
+    "start": 230.98,
+    "end": 231.08
+  },
+  {
+    "word": "able",
+    "start": 231.08,
+    "end": 231.24
+  },
+  {
+    "word": "to",
+    "start": 231.24,
+    "end": 231.36
+  },
+  {
+    "word": "explain",
+    "start": 231.36,
+    "end": 231.84
+  },
+  {
+    "word": "anything",
+    "start": 231.84,
+    "end": 232.26
+  },
+  {
+    "word": "to",
+    "start": 232.26,
+    "end": 232.52
+  },
+  {
+    "word": "anyone,",
+    "start": 232.52,
+    "end": 232.9
+  },
+  {
+    "word": "you'll",
+    "start": 233.32,
+    "end": 233.6
+  },
+  {
+    "word": "be",
+    "start": 233.6,
+    "end": 233.74
+  },
+  {
+    "word": "the",
+    "start": 233.74,
+    "end": 233.94
+  },
+  {
+    "word": "only",
+    "start": 233.94,
+    "end": 234.36
+  },
+  {
+    "word": "person",
+    "start": 234.36,
+    "end": 235.02
+  },
+  {
+    "word": "carrying",
+    "start": 235.02,
+    "end": 235.62
+  },
+  {
+    "word": "the",
+    "start": 235.62,
+    "end": 235.88
+  },
+  {
+    "word": "memories",
+    "start": 235.88,
+    "end": 236.32
+  },
+  {
+    "word": "of",
+    "start": 236.32,
+    "end": 236.64
+  },
+  {
+    "word": "what",
+    "start": 236.64,
+    "end": 236.82
+  },
+  {
+    "word": "you've",
+    "start": 236.82,
+    "end": 237.1
+  },
+  {
+    "word": "gone",
+    "start": 237.1,
+    "end": 237.36
+  },
+  {
+    "word": "through.",
+    "start": 237.36,
+    "end": 237.7
+  },
+  {
+    "word": "So",
+    "start": 238.26,
+    "end": 238.6
+  },
+  {
+    "word": "think",
+    "start": 238.6,
+    "end": 238.86
+  },
+  {
+    "word": "about",
+    "start": 238.86,
+    "end": 239.16
+  },
+  {
+    "word": "it.",
+    "start": 239.16,
+    "end": 239.42
+  },
+  {
+    "word": "You've",
+    "start": 239.94,
+    "end": 240.3
+  },
+  {
+    "word": "seen",
+    "start": 240.3,
+    "end": 240.52
+  },
+  {
+    "word": "the",
+    "start": 240.52,
+    "end": 240.72
+  },
+  {
+    "word": "people",
+    "start": 240.72,
+    "end": 241.0
+  },
+  {
+    "word": "you",
+    "start": 241.0,
+    "end": 241.22
+  },
+  {
+    "word": "love",
+    "start": 241.22,
+    "end": 241.54
+  },
+  {
+    "word": "and",
+    "start": 241.54,
+    "end": 241.72
+  },
+  {
+    "word": "care",
+    "start": 241.72,
+    "end": 242.04
+  },
+  {
+    "word": "about",
+    "start": 242.04,
+    "end": 242.32
+  },
+  {
+    "word": "die,",
+    "start": 242.32,
+    "end": 242.8
+  },
+  {
+    "word": "and",
+    "start": 243.14,
+    "end": 243.5
+  },
+  {
+    "word": "you",
+    "start": 243.5,
+    "end": 243.64
+  },
+  {
+    "word": "can't",
+    "start": 243.64,
+    "end": 244.14
+  },
+  {
+    "word": "tell",
+    "start": 244.14,
+    "end": 244.32
+  },
+  {
+    "word": "any",
+    "start": 244.32,
+    "end": 244.68
+  },
+  {
+    "word": "of",
+    "start": 244.68,
+    "end": 244.88
+  },
+  {
+    "word": "them.",
+    "start": 244.88,
+    "end": 245.08
+  },
+  {
+    "word": "You",
+    "start": 245.08,
+    "end": 245.6
+  },
+  {
+    "word": "can't",
+    "start": 245.6,
+    "end": 246.0
+  },
+  {
+    "word": "ask",
+    "start": 246.0,
+    "end": 246.22
+  },
+  {
+    "word": "for",
+    "start": 246.22,
+    "end": 246.4
+  },
+  {
+    "word": "help.",
+    "start": 246.4,
+    "end": 246.64
+  },
+  {
+    "word": "You",
+    "start": 247.04,
+    "end": 247.2
+  },
+  {
+    "word": "can't",
+    "start": 247.2,
+    "end": 247.58
+  },
+  {
+    "word": "warn",
+    "start": 247.58,
+    "end": 247.9
+  },
+  {
+    "word": "them",
+    "start": 247.9,
+    "end": 248.1
+  },
+  {
+    "word": "properly.",
+    "start": 248.1,
+    "end": 248.5
+  },
+  {
+    "word": "You",
+    "start": 249.02,
+    "end": 249.18
+  },
+  {
+    "word": "can't",
+    "start": 249.18,
+    "end": 249.64
+  },
+  {
+    "word": "even",
+    "start": 249.64,
+    "end": 249.9
+  },
+  {
+    "word": "explain",
+    "start": 249.9,
+    "end": 250.4
+  },
+  {
+    "word": "why",
+    "start": 250.4,
+    "end": 250.8
+  },
+  {
+    "word": "you're",
+    "start": 250.8,
+    "end": 251.06
+  },
+  {
+    "word": "acting",
+    "start": 251.06,
+    "end": 251.34
+  },
+  {
+    "word": "strangely.",
+    "start": 251.34,
+    "end": 252.0
+  },
+  {
+    "word": "And",
+    "start": 252.5,
+    "end": 252.88
+  },
+  {
+    "word": "the",
+    "start": 252.88,
+    "end": 253.02
+  },
+  {
+    "word": "worst",
+    "start": 253.02,
+    "end": 253.28
+  },
+  {
+    "word": "part",
+    "start": 253.28,
+    "end": 253.66
+  },
+  {
+    "word": "is",
+    "start": 253.66,
+    "end": 253.88
+  },
+  {
+    "word": "that",
+    "start": 253.88,
+    "end": 254.08
+  },
+  {
+    "word": "returning",
+    "start": 254.08,
+    "end": 254.56
+  },
+  {
+    "word": "by",
+    "start": 254.56,
+    "end": 254.9
+  },
+  {
+    "word": "death",
+    "start": 254.9,
+    "end": 255.32
+  },
+  {
+    "word": "isn't",
+    "start": 255.32,
+    "end": 255.78
+  },
+  {
+    "word": "harmless.",
+    "start": 255.78,
+    "end": 256.22
+  },
+  {
+    "word": "If",
+    "start": 256.88,
+    "end": 257.14
+  },
+  {
+    "word": "you",
+    "start": 257.14,
+    "end": 257.26
+  },
+  {
+    "word": "attempt",
+    "start": 257.26,
+    "end": 257.6
+  },
+  {
+    "word": "to",
+    "start": 257.6,
+    "end": 257.86
+  },
+  {
+    "word": "tell",
+    "start": 257.86,
+    "end": 258.02
+  },
+  {
+    "word": "anyone,",
+    "start": 258.02,
+    "end": 258.48
+  },
+  {
+    "word": "it'll",
+    "start": 258.78,
+    "end": 259.18
+  },
+  {
+    "word": "either",
+    "start": 259.18,
+    "end": 259.4
+  },
+  {
+    "word": "toy",
+    "start": 259.4,
+    "end": 259.78
+  },
+  {
+    "word": "with",
+    "start": 259.78,
+    "end": 260.06
+  },
+  {
+    "word": "your",
+    "start": 260.06,
+    "end": 260.24
+  },
+  {
+    "word": "heart",
+    "start": 260.24,
+    "end": 260.62
+  },
+  {
+    "word": "or",
+    "start": 260.62,
+    "end": 260.9
+  },
+  {
+    "word": "log",
+    "start": 260.9,
+    "end": 261.18
+  },
+  {
+    "word": "off",
+    "start": 261.18,
+    "end": 261.46
+  },
+  {
+    "word": "the",
+    "start": 261.46,
+    "end": 261.68
+  },
+  {
+    "word": "people",
+    "start": 261.68,
+    "end": 261.96
+  },
+  {
+    "word": "you're",
+    "start": 261.96,
+    "end": 262.3
+  },
+  {
+    "word": "trying",
+    "start": 262.3,
+    "end": 262.56
+  },
+  {
+    "word": "to",
+    "start": 262.56,
+    "end": 262.78
+  },
+  {
+    "word": "tell.",
+    "start": 262.78,
+    "end": 263.12
+  },
+  {
+    "word": "Imagine",
+    "start": 263.88,
+    "end": 264.42
+  },
+  {
+    "word": "carrying",
+    "start": 264.42,
+    "end": 264.86
+  },
+  {
+    "word": "that",
+    "start": 264.86,
+    "end": 265.12
+  },
+  {
+    "word": "every",
+    "start": 265.12,
+    "end": 265.52
+  },
+  {
+    "word": "day",
+    "start": 265.52,
+    "end": 265.88
+  },
+  {
+    "word": "with",
+    "start": 265.88,
+    "end": 266.18
+  },
+  {
+    "word": "nobody",
+    "start": 266.18,
+    "end": 266.6
+  },
+  {
+    "word": "to",
+    "start": 266.6,
+    "end": 266.9
+  },
+  {
+    "word": "share",
+    "start": 266.9,
+    "end": 267.18
+  },
+  {
+    "word": "it",
+    "start": 267.18,
+    "end": 267.34
+  },
+  {
+    "word": "with.",
+    "start": 267.34,
+    "end": 267.52
+  },
+  {
+    "word": "Here's",
+    "start": 268.24,
+    "end": 268.74
+  },
+  {
+    "word": "the",
+    "start": 268.74,
+    "end": 268.88
+  },
+  {
+    "word": "quiet",
+    "start": 268.88,
+    "end": 269.26
+  },
+  {
+    "word": "danger.",
+    "start": 269.26,
+    "end": 269.84
+  },
+  {
+    "word": "What",
+    "start": 270.48,
+    "end": 270.68
+  },
+  {
+    "word": "this",
+    "start": 270.68,
+    "end": 270.98
+  },
+  {
+    "word": "does",
+    "start": 270.98,
+    "end": 271.44
+  },
+  {
+    "word": "to",
+    "start": 271.44,
+    "end": 271.7
+  },
+  {
+    "word": "how",
+    "start": 271.7,
+    "end": 271.92
+  },
+  {
+    "word": "you",
+    "start": 271.92,
+    "end": 272.14
+  },
+  {
+    "word": "see",
+    "start": 272.14,
+    "end": 272.44
+  },
+  {
+    "word": "the",
+    "start": 272.44,
+    "end": 272.64
+  },
+  {
+    "word": "world.",
+    "start": 272.64,
+    "end": 273.1
+  },
+  {
+    "word": "When",
+    "start": 273.58,
+    "end": 273.96
+  },
+  {
+    "word": "failure",
+    "start": 273.96,
+    "end": 274.34
+  },
+  {
+    "word": "has",
+    "start": 274.34,
+    "end": 274.66
+  },
+  {
+    "word": "no",
+    "start": 274.66,
+    "end": 274.88
+  },
+  {
+    "word": "permanent",
+    "start": 274.88,
+    "end": 275.34
+  },
+  {
+    "word": "cost,",
+    "start": 275.34,
+    "end": 275.92
+  },
+  {
+    "word": "you",
+    "start": 276.4,
+    "end": 276.6
+  },
+  {
+    "word": "start",
+    "start": 276.6,
+    "end": 276.88
+  },
+  {
+    "word": "treating",
+    "start": 276.88,
+    "end": 277.3
+  },
+  {
+    "word": "outcomes",
+    "start": 277.3,
+    "end": 278.1
+  },
+  {
+    "word": "like",
+    "start": 278.1,
+    "end": 278.5
+  },
+  {
+    "word": "tries.",
+    "start": 278.5,
+    "end": 278.98
+  },
+  {
+    "word": "But",
+    "start": 279.76,
+    "end": 280.02
+  },
+  {
+    "word": "the",
+    "start": 280.02,
+    "end": 280.18
+  },
+  {
+    "word": "people",
+    "start": 280.18,
+    "end": 280.5
+  },
+  {
+    "word": "in",
+    "start": 280.5,
+    "end": 280.84
+  },
+  {
+    "word": "them",
+    "start": 280.84,
+    "end": 281.02
+  },
+  {
+    "word": "are",
+    "start": 281.02,
+    "end": 281.2
+  },
+  {
+    "word": "real.",
+    "start": 281.2,
+    "end": 281.54
+  },
+  {
+    "word": "In",
+    "start": 282.36,
+    "end": 282.58
+  },
+  {
+    "word": "the",
+    "start": 282.58,
+    "end": 282.72
+  },
+  {
+    "word": "story,",
+    "start": 282.72,
+    "end": 283.14
+  },
+  {
+    "word": "when",
+    "start": 283.56,
+    "end": 283.68
+  },
+  {
+    "word": "Subaru",
+    "start": 283.68,
+    "end": 284.1
+  },
+  {
+    "word": "fails",
+    "start": 284.1,
+    "end": 284.74
+  },
+  {
+    "word": "to",
+    "start": 284.74,
+    "end": 284.94
+  },
+  {
+    "word": "save",
+    "start": 284.94,
+    "end": 285.28
+  },
+  {
+    "word": "people",
+    "start": 285.28,
+    "end": 285.66
+  },
+  {
+    "word": "he",
+    "start": 285.66,
+    "end": 285.84
+  },
+  {
+    "word": "loves,",
+    "start": 285.84,
+    "end": 286.22
+  },
+  {
+    "word": "he",
+    "start": 286.58,
+    "end": 286.7
+  },
+  {
+    "word": "falls",
+    "start": 286.7,
+    "end": 287.08
+  },
+  {
+    "word": "into",
+    "start": 287.08,
+    "end": 287.42
+  },
+  {
+    "word": "severe",
+    "start": 287.42,
+    "end": 288.02
+  },
+  {
+    "word": "tunnel",
+    "start": 288.02,
+    "end": 288.5
+  },
+  {
+    "word": "vision",
+    "start": 288.5,
+    "end": 288.92
+  },
+  {
+    "word": "and",
+    "start": 288.92,
+    "end": 289.14
+  },
+  {
+    "word": "hatred,",
+    "start": 289.14,
+    "end": 289.54
+  },
+  {
+    "word": "especially",
+    "start": 289.96,
+    "end": 290.68
+  },
+  {
+    "word": "toward",
+    "start": 290.68,
+    "end": 291.04
+  },
+  {
+    "word": "the",
+    "start": 291.04,
+    "end": 291.32
+  },
+  {
+    "word": "cult",
+    "start": 291.32,
+    "end": 291.64
+  },
+  {
+    "word": "responsible.",
+    "start": 291.64,
+    "end": 292.28
+  },
+  {
+    "word": "That's",
+    "start": 293.16,
+    "end": 293.72
+  },
+  {
+    "word": "the",
+    "start": 293.72,
+    "end": 293.86
+  },
+  {
+    "word": "trap.",
+    "start": 293.86,
+    "end": 294.1
+  },
+  {
+    "word": "Every",
+    "start": 294.74,
+    "end": 295.12
+  },
+  {
+    "word": "loop",
+    "start": 295.12,
+    "end": 295.44
+  },
+  {
+    "word": "you're",
+    "start": 295.44,
+    "end": 295.7
+  },
+  {
+    "word": "not",
+    "start": 295.7,
+    "end": 295.86
+  },
+  {
+    "word": "just",
+    "start": 295.86,
+    "end": 296.12
+  },
+  {
+    "word": "solving",
+    "start": 296.12,
+    "end": 296.56
+  },
+  {
+    "word": "a",
+    "start": 296.56,
+    "end": 296.76
+  },
+  {
+    "word": "problem.",
+    "start": 296.76,
+    "end": 297.14
+  },
+  {
+    "word": "You're",
+    "start": 297.14,
+    "end": 297.88
+  },
+  {
+    "word": "losing",
+    "start": 297.88,
+    "end": 298.3
+  },
+  {
+    "word": "someone",
+    "start": 298.3,
+    "end": 298.82
+  },
+  {
+    "word": "over",
+    "start": 298.82,
+    "end": 299.48
+  },
+  {
+    "word": "and",
+    "start": 299.48,
+    "end": 299.8
+  },
+  {
+    "word": "over",
+    "start": 299.8,
+    "end": 300.26
+  },
+  {
+    "word": "and",
+    "start": 300.26,
+    "end": 300.84
+  },
+  {
+    "word": "carrying",
+    "start": 300.84,
+    "end": 301.26
+  },
+  {
+    "word": "every",
+    "start": 301.26,
+    "end": 301.9
+  },
+  {
+    "word": "version",
+    "start": 301.9,
+    "end": 302.44
+  },
+  {
+    "word": "of",
+    "start": 302.44,
+    "end": 302.64
+  },
+  {
+    "word": "that",
+    "start": 302.64,
+    "end": 302.86
+  },
+  {
+    "word": "loss.",
+    "start": 302.86,
+    "end": 303.22
+  },
+  {
+    "word": "In",
+    "start": 303.66,
+    "end": 304.3
+  },
+  {
+    "word": "real",
+    "start": 304.3,
+    "end": 304.56
+  },
+  {
+    "word": "life,",
+    "start": 304.56,
+    "end": 304.98
+  },
+  {
+    "word": "you'd",
+    "start": 305.04,
+    "end": 305.28
+  },
+  {
+    "word": "have",
+    "start": 305.28,
+    "end": 305.4
+  },
+  {
+    "word": "to",
+    "start": 305.4,
+    "end": 305.54
+  },
+  {
+    "word": "fight",
+    "start": 305.54,
+    "end": 305.82
+  },
+  {
+    "word": "two",
+    "start": 305.82,
+    "end": 306.18
+  },
+  {
+    "word": "urges.",
+    "start": 306.18,
+    "end": 306.56
+  },
+  {
+    "word": "One",
+    "start": 307.02,
+    "end": 307.36
+  },
+  {
+    "word": "is",
+    "start": 307.36,
+    "end": 307.62
+  },
+  {
+    "word": "to",
+    "start": 307.62,
+    "end": 307.74
+  },
+  {
+    "word": "stop",
+    "start": 307.74,
+    "end": 308.06
+  },
+  {
+    "word": "caring",
+    "start": 308.06,
+    "end": 308.42
+  },
+  {
+    "word": "because",
+    "start": 308.42,
+    "end": 308.82
+  },
+  {
+    "word": "it",
+    "start": 308.82,
+    "end": 309.04
+  },
+  {
+    "word": "hurts",
+    "start": 309.04,
+    "end": 309.34
+  },
+  {
+    "word": "too",
+    "start": 309.34,
+    "end": 309.6
+  },
+  {
+    "word": "much.",
+    "start": 309.6,
+    "end": 309.84
+  },
+  {
+    "word": "The",
+    "start": 310.32,
+    "end": 310.5
+  },
+  {
+    "word": "other",
+    "start": 310.5,
+    "end": 310.72
+  },
+  {
+    "word": "is",
+    "start": 310.72,
+    "end": 310.98
+  },
+  {
+    "word": "to",
+    "start": 310.98,
+    "end": 311.1
+  },
+  {
+    "word": "get",
+    "start": 311.1,
+    "end": 311.26
+  },
+  {
+    "word": "so",
+    "start": 311.26,
+    "end": 311.62
+  },
+  {
+    "word": "obsessed",
+    "start": 311.62,
+    "end": 312.1
+  },
+  {
+    "word": "with",
+    "start": 312.1,
+    "end": 312.46
+  },
+  {
+    "word": "one",
+    "start": 312.46,
+    "end": 312.74
+  },
+  {
+    "word": "outcome",
+    "start": 312.74,
+    "end": 313.16
+  },
+  {
+    "word": "that",
+    "start": 313.16,
+    "end": 313.48
+  },
+  {
+    "word": "you",
+    "start": 313.48,
+    "end": 313.64
+  },
+  {
+    "word": "stop",
+    "start": 313.64,
+    "end": 313.94
+  },
+  {
+    "word": "seeing",
+    "start": 313.94,
+    "end": 314.4
+  },
+  {
+    "word": "anything",
+    "start": 314.4,
+    "end": 314.94
+  },
+  {
+    "word": "else.",
+    "start": 314.94,
+    "end": 315.28
+  },
+  {
+    "word": "But",
+    "start": 315.96,
+    "end": 316.2
+  },
+  {
+    "word": "despite",
+    "start": 316.2,
+    "end": 316.54
+  },
+  {
+    "word": "all",
+    "start": 316.54,
+    "end": 316.9
+  },
+  {
+    "word": "that,",
+    "start": 316.9,
+    "end": 317.16
+  },
+  {
+    "word": "why",
+    "start": 317.58,
+    "end": 317.84
+  },
+  {
+    "word": "doesn't",
+    "start": 317.84,
+    "end": 318.3
+  },
+  {
+    "word": "Subaru",
+    "start": 318.3,
+    "end": 318.66
+  },
+  {
+    "word": "quit?",
+    "start": 318.66,
+    "end": 319.18
+  },
+  {
+    "word": "Because",
+    "start": 319.8,
+    "end": 320.3
+  },
+  {
+    "word": "the",
+    "start": 320.3,
+    "end": 320.56
+  },
+  {
+    "word": "real",
+    "start": 320.56,
+    "end": 320.9
+  },
+  {
+    "word": "power",
+    "start": 320.9,
+    "end": 321.42
+  },
+  {
+    "word": "isn't",
+    "start": 321.42,
+    "end": 321.92
+  },
+  {
+    "word": "the",
+    "start": 321.92,
+    "end": 322.12
+  },
+  {
+    "word": "respawn.",
+    "start": 322.12,
+    "end": 322.58
+  },
+  {
+    "word": "It's",
+    "start": 322.94,
+    "end": 323.32
+  },
+  {
+    "word": "the",
+    "start": 323.32,
+    "end": 323.46
+  },
+  {
+    "word": "choice",
+    "start": 323.46,
+    "end": 323.8
+  },
+  {
+    "word": "to",
+    "start": 323.8,
+    "end": 324.06
+  },
+  {
+    "word": "get",
+    "start": 324.06,
+    "end": 324.28
+  },
+  {
+    "word": "back",
+    "start": 324.28,
+    "end": 324.5
+  },
+  {
+    "word": "up.",
+    "start": 324.5,
+    "end": 324.78
+  },
+  {
+    "word": "He",
+    "start": 325.3,
+    "end": 325.62
+  },
+  {
+    "word": "keeps",
+    "start": 325.62,
+    "end": 326.0
+  },
+  {
+    "word": "going",
+    "start": 326.0,
+    "end": 326.4
+  },
+  {
+    "word": "because",
+    "start": 326.4,
+    "end": 326.86
+  },
+  {
+    "word": "of",
+    "start": 326.86,
+    "end": 327.1
+  },
+  {
+    "word": "the",
+    "start": 327.1,
+    "end": 327.22
+  },
+  {
+    "word": "people",
+    "start": 327.22,
+    "end": 327.54
+  },
+  {
+    "word": "he's",
+    "start": 327.54,
+    "end": 327.84
+  },
+  {
+    "word": "fighting",
+    "start": 327.84,
+    "end": 328.14
+  },
+  {
+    "word": "for.",
+    "start": 328.14,
+    "end": 328.54
+  },
+  {
+    "word": "The",
+    "start": 329.14,
+    "end": 329.28
+  },
+  {
+    "word": "respawn",
+    "start": 329.28,
+    "end": 329.86
+  },
+  {
+    "word": "gives",
+    "start": 329.86,
+    "end": 330.18
+  },
+  {
+    "word": "him",
+    "start": 330.18,
+    "end": 330.38
+  },
+  {
+    "word": "the",
+    "start": 330.38,
+    "end": 330.5
+  },
+  {
+    "word": "chance.",
+    "start": 330.5,
+    "end": 330.88
+  },
+  {
+    "word": "The",
+    "start": 331.38,
+    "end": 331.52
+  },
+  {
+    "word": "decision",
+    "start": 331.52,
+    "end": 331.96
+  },
+  {
+    "word": "is",
+    "start": 331.96,
+    "end": 332.46
+  },
+  {
+    "word": "his.",
+    "start": 332.46,
+    "end": 332.76
+  },
+  {
+    "word": "And",
+    "start": 333.54,
+    "end": 333.9
+  },
+  {
+    "word": "in",
+    "start": 333.9,
+    "end": 334.0
+  },
+  {
+    "word": "a",
+    "start": 334.0,
+    "end": 334.12
+  },
+  {
+    "word": "smaller",
+    "start": 334.12,
+    "end": 334.44
+  },
+  {
+    "word": "way,",
+    "start": 334.44,
+    "end": 334.8
+  },
+  {
+    "word": "you",
+    "start": 334.94,
+    "end": 335.08
+  },
+  {
+    "word": "already",
+    "start": 335.08,
+    "end": 335.38
+  },
+  {
+    "word": "have",
+    "start": 335.38,
+    "end": 335.72
+  },
+  {
+    "word": "that.",
+    "start": 335.72,
+    "end": 335.94
+  },
+  {
+    "word": "You",
+    "start": 336.44,
+    "end": 336.7
+  },
+  {
+    "word": "can't",
+    "start": 336.7,
+    "end": 337.14
+  },
+  {
+    "word": "respawn",
+    "start": 337.14,
+    "end": 337.78
+  },
+  {
+    "word": "after",
+    "start": 337.78,
+    "end": 338.12
+  },
+  {
+    "word": "dying,",
+    "start": 338.12,
+    "end": 338.5
+  },
+  {
+    "word": "but",
+    "start": 338.84,
+    "end": 339.1
+  },
+  {
+    "word": "you",
+    "start": 339.1,
+    "end": 339.26
+  },
+  {
+    "word": "can",
+    "start": 339.26,
+    "end": 339.54
+  },
+  {
+    "word": "learn",
+    "start": 339.54,
+    "end": 339.9
+  },
+  {
+    "word": "from",
+    "start": 339.9,
+    "end": 340.16
+  },
+  {
+    "word": "failure,",
+    "start": 340.16,
+    "end": 340.6
+  },
+  {
+    "word": "ask",
+    "start": 341.0,
+    "end": 341.22
+  },
+  {
+    "word": "for",
+    "start": 341.22,
+    "end": 341.46
+  },
+  {
+    "word": "help",
+    "start": 341.46,
+    "end": 341.72
+  },
+  {
+    "word": "and",
+    "start": 341.72,
+    "end": 341.94
+  },
+  {
+    "word": "try",
+    "start": 341.94,
+    "end": 342.22
+  },
+  {
+    "word": "again.",
+    "start": 342.22,
+    "end": 342.58
+  },
+  {
+    "word": "The",
+    "start": 343.28,
+    "end": 343.44
+  },
+  {
+    "word": "difference",
+    "start": 343.44,
+    "end": 343.74
+  },
+  {
+    "word": "is,",
+    "start": 343.74,
+    "end": 344.12
+  },
+  {
+    "word": "you",
+    "start": 344.54,
+    "end": 344.74
+  },
+  {
+    "word": "don't",
+    "start": 344.74,
+    "end": 345.14
+  },
+  {
+    "word": "have",
+    "start": 345.14,
+    "end": 345.36
+  },
+  {
+    "word": "to",
+    "start": 345.36,
+    "end": 345.54
+  },
+  {
+    "word": "do",
+    "start": 345.54,
+    "end": 345.8
+  },
+  {
+    "word": "it",
+    "start": 345.8,
+    "end": 345.92
+  },
+  {
+    "word": "alone.",
+    "start": 345.92,
+    "end": 346.3
+  },
+  {
+    "word": "So,",
+    "start": 347.14,
+    "end": 347.5
+  },
+  {
+    "word": "would",
+    "start": 347.82,
+    "end": 348.06
+  },
+  {
+    "word": "you",
+    "start": 348.06,
+    "end": 348.24
+  },
+  {
+    "word": "actually",
+    "start": 348.24,
+    "end": 348.66
+  },
+  {
+    "word": "take",
+    "start": 348.66,
+    "end": 349.02
+  },
+  {
+    "word": "it?",
+    "start": 349.02,
+    "end": 349.2
+  },
+  {
+    "word": "Most",
+    "start": 349.66,
+    "end": 349.98
+  },
+  {
+    "word": "people",
+    "start": 349.98,
+    "end": 350.26
+  },
+  {
+    "word": "say",
+    "start": 350.26,
+    "end": 350.56
+  },
+  {
+    "word": "yes,",
+    "start": 350.56,
+    "end": 350.9
+  },
+  {
+    "word": "right",
+    "start": 351.08,
+    "end": 351.26
+  },
+  {
+    "word": "up",
+    "start": 351.26,
+    "end": 351.52
+  },
+  {
+    "word": "until",
+    "start": 351.52,
+    "end": 351.78
+  },
+  {
+    "word": "they",
+    "start": 351.78,
+    "end": 352.06
+  },
+  {
+    "word": "actually",
+    "start": 352.06,
+    "end": 352.56
+  },
+  {
+    "word": "experience",
+    "start": 352.56,
+    "end": 353.32
+  },
+  {
+    "word": "the",
+    "start": 353.32,
+    "end": 353.54
+  },
+  {
+    "word": "agony",
+    "start": 353.54,
+    "end": 353.96
+  },
+  {
+    "word": "themselves.",
+    "start": 353.96,
+    "end": 354.4
+  },
+  {
+    "word": "It's",
+    "start": 354.96000000000004,
+    "end": 355.48
+  },
+  {
+    "word": "not",
+    "start": 355.48,
+    "end": 355.66
+  },
+  {
+    "word": "a",
+    "start": 355.66,
+    "end": 355.86
+  },
+  {
+    "word": "cheat",
+    "start": 355.86,
+    "end": 356.12
+  },
+  {
+    "word": "code.",
+    "start": 356.12,
+    "end": 356.52
+  },
+  {
+    "word": "It's",
+    "start": 356.98,
+    "end": 357.3
+  },
+  {
+    "word": "a",
+    "start": 357.3,
+    "end": 357.36
+  },
+  {
+    "word": "test",
+    "start": 357.36,
+    "end": 357.74
+  },
+  {
+    "word": "of",
+    "start": 357.74,
+    "end": 357.96
+  },
+  {
+    "word": "who",
+    "start": 357.96,
+    "end": 358.16
+  },
+  {
+    "word": "you",
+    "start": 358.16,
+    "end": 358.34
+  },
+  {
+    "word": "are",
+    "start": 358.34,
+    "end": 358.78
+  },
+  {
+    "word": "when",
+    "start": 358.78,
+    "end": 359.14
+  },
+  {
+    "word": "you're",
+    "start": 359.14,
+    "end": 359.34
+  },
+  {
+    "word": "unable",
+    "start": 359.34,
+    "end": 359.76
+  },
+  {
+    "word": "to",
+    "start": 359.76,
+    "end": 360.0
+  },
+  {
+    "word": "quit.",
+    "start": 360.0,
+    "end": 360.24
+  }
+]
