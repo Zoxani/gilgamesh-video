@@ -1,0 +1,2237 @@
+[
+  {
+    "word": "Disney's",
+    "start": 0.0,
+    "end": 1.24
+  },
+  {
+    "word": "own",
+    "start": 1.24,
+    "end": 1.48
+  },
+  {
+    "word": "studio",
+    "start": 1.48,
+    "end": 2.02
+  },
+  {
+    "word": "tried",
+    "start": 2.02,
+    "end": 2.42
+  },
+  {
+    "word": "to",
+    "start": 2.42,
+    "end": 2.6
+  },
+  {
+    "word": "cut",
+    "start": 2.6,
+    "end": 2.82
+  },
+  {
+    "word": "43",
+    "start": 2.82,
+    "end": 3.38
+  },
+  {
+    "word": "minutes",
+    "start": 3.38,
+    "end": 3.94
+  },
+  {
+    "word": "out",
+    "start": 3.94,
+    "end": 4.22
+  },
+  {
+    "word": "of",
+    "start": 4.22,
+    "end": 4.34
+  },
+  {
+    "word": "a",
+    "start": 4.34,
+    "end": 4.46
+  },
+  {
+    "word": "Miyazaki",
+    "start": 4.46,
+    "end": 4.94
+  },
+  {
+    "word": "film.",
+    "start": 4.94,
+    "end": 5.4
+  },
+  {
+    "word": "Ghibli's",
+    "start": 5.94,
+    "end": 6.42
+  },
+  {
+    "word": "answer?",
+    "start": 6.42,
+    "end": 6.68
+  },
+  {
+    "word": "A",
+    "start": 7.16,
+    "end": 7.3
+  },
+  {
+    "word": "katana.",
+    "start": 7.3,
+    "end": 7.78
+  },
+  {
+    "word": "That",
+    "start": 8.5,
+    "end": 8.78
+  },
+  {
+    "word": "film",
+    "start": 8.78,
+    "end": 9.08
+  },
+  {
+    "word": "was",
+    "start": 9.08,
+    "end": 9.3
+  },
+  {
+    "word": "Princess",
+    "start": 9.3,
+    "end": 9.7
+  },
+  {
+    "word": "Mononoke,",
+    "start": 9.7,
+    "end": 10.36
+  },
+  {
+    "word": "and",
+    "start": 10.8,
+    "end": 11.04
+  },
+  {
+    "word": "it",
+    "start": 11.04,
+    "end": 11.16
+  },
+  {
+    "word": "only",
+    "start": 11.16,
+    "end": 11.48
+  },
+  {
+    "word": "happened",
+    "start": 11.48,
+    "end": 11.98
+  },
+  {
+    "word": "because",
+    "start": 11.98,
+    "end": 12.34
+  },
+  {
+    "word": "Disney",
+    "start": 12.34,
+    "end": 12.76
+  },
+  {
+    "word": "didn't",
+    "start": 12.76,
+    "end": 13.28
+  },
+  {
+    "word": "own",
+    "start": 13.28,
+    "end": 13.62
+  },
+  {
+    "word": "Ghibli.",
+    "start": 13.62,
+    "end": 14.08
+  },
+  {
+    "word": "So",
+    "start": 14.64,
+    "end": 14.96
+  },
+  {
+    "word": "what",
+    "start": 14.96,
+    "end": 15.24
+  },
+  {
+    "word": "if",
+    "start": 15.24,
+    "end": 15.44
+  },
+  {
+    "word": "it",
+    "start": 15.44,
+    "end": 15.56
+  },
+  {
+    "word": "had?",
+    "start": 15.56,
+    "end": 15.9
+  },
+  {
+    "word": "Miramax,",
+    "start": 17.080000000000002,
+    "end": 17.88
+  },
+  {
+    "word": "owned",
+    "start": 18.08,
+    "end": 18.52
+  },
+  {
+    "word": "by",
+    "start": 18.52,
+    "end": 18.8
+  },
+  {
+    "word": "Disney,",
+    "start": 18.8,
+    "end": 19.2
+  },
+  {
+    "word": "wanted",
+    "start": 19.82,
+    "end": 20.16
+  },
+  {
+    "word": "Mononoke",
+    "start": 20.16,
+    "end": 20.8
+  },
+  {
+    "word": "trimmed",
+    "start": 20.8,
+    "end": 21.32
+  },
+  {
+    "word": "from",
+    "start": 21.32,
+    "end": 21.68
+  },
+  {
+    "word": "133",
+    "start": 21.68,
+    "end": 23.1
+  },
+  {
+    "word": "minutes",
+    "start": 23.1,
+    "end": 23.46
+  },
+  {
+    "word": "to",
+    "start": 23.46,
+    "end": 23.76
+  },
+  {
+    "word": "90.",
+    "start": 23.76,
+    "end": 24.2
+  },
+  {
+    "word": "That",
+    "start": 24.82,
+    "end": 25.3
+  },
+  {
+    "word": "broke",
+    "start": 25.3,
+    "end": 25.7
+  },
+  {
+    "word": "the",
+    "start": 25.7,
+    "end": 25.98
+  },
+  {
+    "word": "creative",
+    "start": 25.98,
+    "end": 26.28
+  },
+  {
+    "word": "terms",
+    "start": 26.28,
+    "end": 26.86
+  },
+  {
+    "word": "Disney",
+    "start": 26.86,
+    "end": 27.32
+  },
+  {
+    "word": "had",
+    "start": 27.32,
+    "end": 27.52
+  },
+  {
+    "word": "agreed",
+    "start": 27.52,
+    "end": 27.82
+  },
+  {
+    "word": "to",
+    "start": 27.82,
+    "end": 28.12
+  },
+  {
+    "word": "with",
+    "start": 28.12,
+    "end": 28.34
+  },
+  {
+    "word": "Miyazaki.",
+    "start": 28.34,
+    "end": 28.9
+  },
+  {
+    "word": "So",
+    "start": 29.7,
+    "end": 30.06
+  },
+  {
+    "word": "Ghibli's",
+    "start": 30.06,
+    "end": 30.56
+  },
+  {
+    "word": "producer",
+    "start": 30.56,
+    "end": 31.08
+  },
+  {
+    "word": "Toshio",
+    "start": 31.08,
+    "end": 31.66
+  },
+  {
+    "word": "Suzuki",
+    "start": 31.66,
+    "end": 32.1
+  },
+  {
+    "word": "walked",
+    "start": 32.1,
+    "end": 32.86
+  },
+  {
+    "word": "into",
+    "start": 32.86,
+    "end": 33.16
+  },
+  {
+    "word": "a",
+    "start": 33.16,
+    "end": 33.36
+  },
+  {
+    "word": "room",
+    "start": 33.36,
+    "end": 33.58
+  },
+  {
+    "word": "full",
+    "start": 33.58,
+    "end": 33.88
+  },
+  {
+    "word": "of",
+    "start": 33.88,
+    "end": 34.06
+  },
+  {
+    "word": "Miramax",
+    "start": 34.06,
+    "end": 34.64
+  },
+  {
+    "word": "staff,",
+    "start": 34.64,
+    "end": 35.0
+  },
+  {
+    "word": "presented",
+    "start": 35.44,
+    "end": 35.84
+  },
+  {
+    "word": "a",
+    "start": 35.84,
+    "end": 36.1
+  },
+  {
+    "word": "katana,",
+    "start": 36.1,
+    "end": 36.52
+  },
+  {
+    "word": "and",
+    "start": 36.86,
+    "end": 36.9
+  },
+  {
+    "word": "declared,",
+    "start": 36.9,
+    "end": 37.28
+  },
+  {
+    "word": "no",
+    "start": 37.7,
+    "end": 38.02
+  },
+  {
+    "word": "cuts.",
+    "start": 38.02,
+    "end": 38.46
+  },
+  {
+    "word": "Sometime",
+    "start": 39.3,
+    "end": 39.96
+  },
+  {
+    "word": "after,",
+    "start": 39.96,
+    "end": 40.36
+  },
+  {
+    "word": "a",
+    "start": 40.54,
+    "end": 40.66
+  },
+  {
+    "word": "former",
+    "start": 40.66,
+    "end": 40.9
+  },
+  {
+    "word": "Ghibli",
+    "start": 40.9,
+    "end": 41.32
+  },
+  {
+    "word": "executive",
+    "start": 41.32,
+    "end": 41.82
+  },
+  {
+    "word": "says",
+    "start": 41.82,
+    "end": 42.2
+  },
+  {
+    "word": "he",
+    "start": 42.2,
+    "end": 42.46
+  },
+  {
+    "word": "bought",
+    "start": 42.46,
+    "end": 42.76
+  },
+  {
+    "word": "it",
+    "start": 42.76,
+    "end": 42.9
+  },
+  {
+    "word": "at",
+    "start": 42.9,
+    "end": 43.02
+  },
+  {
+    "word": "a",
+    "start": 43.02,
+    "end": 43.12
+  },
+  {
+    "word": "shop",
+    "start": 43.12,
+    "end": 43.42
+  },
+  {
+    "word": "that",
+    "start": 43.42,
+    "end": 43.64
+  },
+  {
+    "word": "sold",
+    "start": 43.64,
+    "end": 43.92
+  },
+  {
+    "word": "replica",
+    "start": 43.92,
+    "end": 44.38
+  },
+  {
+    "word": "props.",
+    "start": 44.38,
+    "end": 44.78
+  },
+  {
+    "word": "Weinstein",
+    "start": 45.42,
+    "end": 45.88
+  },
+  {
+    "word": "reportedly",
+    "start": 45.88,
+    "end": 46.44
+  },
+  {
+    "word": "exploded",
+    "start": 46.44,
+    "end": 47.16
+  },
+  {
+    "word": "and",
+    "start": 47.16,
+    "end": 47.58
+  },
+  {
+    "word": "threatened",
+    "start": 47.58,
+    "end": 48.0
+  },
+  {
+    "word": "that",
+    "start": 48.0,
+    "end": 48.32
+  },
+  {
+    "word": "executive's",
+    "start": 48.32,
+    "end": 49.06
+  },
+  {
+    "word": "career.",
+    "start": 49.06,
+    "end": 49.28
+  },
+  {
+    "word": "The",
+    "start": 49.94,
+    "end": 50.12
+  },
+  {
+    "word": "sword",
+    "start": 50.12,
+    "end": 50.42
+  },
+  {
+    "word": "was",
+    "start": 50.42,
+    "end": 50.68
+  },
+  {
+    "word": "fake,",
+    "start": 50.68,
+    "end": 50.9
+  },
+  {
+    "word": "the",
+    "start": 51.32,
+    "end": 51.42
+  },
+  {
+    "word": "message",
+    "start": 51.42,
+    "end": 51.74
+  },
+  {
+    "word": "wasn't.",
+    "start": 51.74,
+    "end": 52.22
+  },
+  {
+    "word": "The",
+    "start": 52.68,
+    "end": 52.86
+  },
+  {
+    "word": "film",
+    "start": 52.86,
+    "end": 53.16
+  },
+  {
+    "word": "came",
+    "start": 53.16,
+    "end": 53.4
+  },
+  {
+    "word": "out",
+    "start": 53.4,
+    "end": 53.68
+  },
+  {
+    "word": "uncut.",
+    "start": 53.68,
+    "end": 54.26
+  },
+  {
+    "word": "Miyazaki",
+    "start": 54.88,
+    "end": 55.36
+  },
+  {
+    "word": "had",
+    "start": 55.36,
+    "end": 55.6
+  },
+  {
+    "word": "been",
+    "start": 55.6,
+    "end": 55.78
+  },
+  {
+    "word": "burned",
+    "start": 55.78,
+    "end": 56.08
+  },
+  {
+    "word": "before",
+    "start": 56.08,
+    "end": 56.5
+  },
+  {
+    "word": "in",
+    "start": 56.5,
+    "end": 56.74
+  },
+  {
+    "word": "America.",
+    "start": 56.74,
+    "end": 57.04
+  },
+  {
+    "word": "Do",
+    "start": 57.51,
+    "end": 57.86
+  },
+  {
+    "word": "you",
+    "start": 57.86,
+    "end": 58.02
+  },
+  {
+    "word": "remember",
+    "start": 58.02,
+    "end": 58.34
+  },
+  {
+    "word": "Nosekar?",
+    "start": 58.34,
+    "end": 59.04
+  },
+  {
+    "word": "Well,",
+    "start": 59.52,
+    "end": 59.88
+  },
+  {
+    "word": "that",
+    "start": 60.36,
+    "end": 60.52
+  },
+  {
+    "word": "was",
+    "start": 60.52,
+    "end": 60.7
+  },
+  {
+    "word": "done",
+    "start": 60.7,
+    "end": 60.94
+  },
+  {
+    "word": "by",
+    "start": 60.94,
+    "end": 61.18
+  },
+  {
+    "word": "him,",
+    "start": 61.18,
+    "end": 61.52
+  },
+  {
+    "word": "and",
+    "start": 61.8,
+    "end": 61.98
+  },
+  {
+    "word": "it",
+    "start": 61.98,
+    "end": 62.08
+  },
+  {
+    "word": "was",
+    "start": 62.08,
+    "end": 62.24
+  },
+  {
+    "word": "heavily",
+    "start": 62.24,
+    "end": 62.62
+  },
+  {
+    "word": "edited",
+    "start": 62.62,
+    "end": 63.2
+  },
+  {
+    "word": "and",
+    "start": 63.2,
+    "end": 63.52
+  },
+  {
+    "word": "renamed",
+    "start": 63.52,
+    "end": 64.02
+  },
+  {
+    "word": "to",
+    "start": 64.02,
+    "end": 64.4
+  },
+  {
+    "word": "Warriors",
+    "start": 64.4,
+    "end": 64.82
+  },
+  {
+    "word": "of",
+    "start": 64.82,
+    "end": 65.14
+  },
+  {
+    "word": "the",
+    "start": 65.14,
+    "end": 65.28
+  },
+  {
+    "word": "Wind.",
+    "start": 65.28,
+    "end": 65.54
+  },
+  {
+    "word": "About",
+    "start": 66.12,
+    "end": 66.34
+  },
+  {
+    "word": "22",
+    "start": 66.34,
+    "end": 67.02
+  },
+  {
+    "word": "minutes",
+    "start": 67.02,
+    "end": 67.42
+  },
+  {
+    "word": "gone,",
+    "start": 67.42,
+    "end": 67.84
+  },
+  {
+    "word": "dialogue",
+    "start": 68.32,
+    "end": 68.74
+  },
+  {
+    "word": "mistranslated,",
+    "start": 68.74,
+    "end": 69.82
+  },
+  {
+    "word": "names",
+    "start": 70.22,
+    "end": 70.56
+  },
+  {
+    "word": "changed.",
+    "start": 70.56,
+    "end": 71.02
+  },
+  {
+    "word": "So",
+    "start": 71.58,
+    "end": 71.78
+  },
+  {
+    "word": "after",
+    "start": 71.78,
+    "end": 72.04
+  },
+  {
+    "word": "that,",
+    "start": 72.04,
+    "end": 72.36
+  },
+  {
+    "word": "he",
+    "start": 72.64,
+    "end": 72.78
+  },
+  {
+    "word": "demanded",
+    "start": 72.78,
+    "end": 73.2
+  },
+  {
+    "word": "full",
+    "start": 73.2,
+    "end": 73.6
+  },
+  {
+    "word": "control",
+    "start": 73.6,
+    "end": 74.18
+  },
+  {
+    "word": "over",
+    "start": 74.18,
+    "end": 74.56
+  },
+  {
+    "word": "Ghibli's",
+    "start": 74.56,
+    "end": 75.14
+  },
+  {
+    "word": "overseas",
+    "start": 75.14,
+    "end": 75.58
+  },
+  {
+    "word": "releases.",
+    "start": 75.58,
+    "end": 76.18
+  },
+  {
+    "word": "Which",
+    "start": 76.92,
+    "end": 77.14
+  },
+  {
+    "word": "was",
+    "start": 77.14,
+    "end": 77.36
+  },
+  {
+    "word": "a",
+    "start": 77.36,
+    "end": 77.52
+  },
+  {
+    "word": "good",
+    "start": 77.52,
+    "end": 77.7
+  },
+  {
+    "word": "move",
+    "start": 77.7,
+    "end": 78.04
+  },
+  {
+    "word": "in",
+    "start": 78.04,
+    "end": 78.2
+  },
+  {
+    "word": "my",
+    "start": 78.2,
+    "end": 78.4
+  },
+  {
+    "word": "opinion.",
+    "start": 78.4,
+    "end": 78.76
+  },
+  {
+    "word": "At",
+    "start": 79.4,
+    "end": 79.66
+  },
+  {
+    "word": "the",
+    "start": 79.66,
+    "end": 79.78
+  },
+  {
+    "word": "time",
+    "start": 79.78,
+    "end": 80.1
+  },
+  {
+    "word": "they",
+    "start": 80.1,
+    "end": 80.26
+  },
+  {
+    "word": "practically",
+    "start": 80.26,
+    "end": 80.8
+  },
+  {
+    "word": "treated",
+    "start": 80.8,
+    "end": 81.24
+  },
+  {
+    "word": "the",
+    "start": 81.24,
+    "end": 81.46
+  },
+  {
+    "word": "film",
+    "start": 81.46,
+    "end": 81.8
+  },
+  {
+    "word": "as",
+    "start": 81.8,
+    "end": 81.98
+  },
+  {
+    "word": "a",
+    "start": 81.98,
+    "end": 82.12
+  },
+  {
+    "word": "disposable",
+    "start": 82.12,
+    "end": 82.68
+  },
+  {
+    "word": "children's",
+    "start": 82.68,
+    "end": 83.56
+  },
+  {
+    "word": "action",
+    "start": 83.56,
+    "end": 83.8
+  },
+  {
+    "word": "cartoon",
+    "start": 83.8,
+    "end": 84.42
+  },
+  {
+    "word": "rather",
+    "start": 84.42,
+    "end": 84.8
+  },
+  {
+    "word": "than",
+    "start": 84.8,
+    "end": 85.14
+  },
+  {
+    "word": "serious",
+    "start": 85.14,
+    "end": 85.54
+  },
+  {
+    "word": "art.",
+    "start": 85.54,
+    "end": 86.02
+  },
+  {
+    "word": "I'm",
+    "start": 86.58,
+    "end": 86.9
+  },
+  {
+    "word": "being",
+    "start": 86.9,
+    "end": 87.06
+  },
+  {
+    "word": "dead",
+    "start": 87.06,
+    "end": 87.4
+  },
+  {
+    "word": "serious,",
+    "start": 87.4,
+    "end": 87.84
+  },
+  {
+    "word": "so",
+    "start": 88.12,
+    "end": 88.4
+  },
+  {
+    "word": "something",
+    "start": 88.4,
+    "end": 88.78
+  },
+  {
+    "word": "had",
+    "start": 88.78,
+    "end": 89.08
+  },
+  {
+    "word": "to",
+    "start": 89.08,
+    "end": 89.24
+  },
+  {
+    "word": "be",
+    "start": 89.24,
+    "end": 89.38
+  },
+  {
+    "word": "done.",
+    "start": 89.38,
+    "end": 89.74
+  },
+  {
+    "word": "Under",
+    "start": 90.54,
+    "end": 91.02
+  },
+  {
+    "word": "the",
+    "start": 91.02,
+    "end": 91.18
+  },
+  {
+    "word": "1996",
+    "start": 91.18,
+    "end": 91.82
+  },
+  {
+    "word": "deal,",
+    "start": 91.82,
+    "end": 92.56
+  },
+  {
+    "word": "Disney",
+    "start": 92.88,
+    "end": 93.14
+  },
+  {
+    "word": "only",
+    "start": 93.14,
+    "end": 93.56
+  },
+  {
+    "word": "distributed.",
+    "start": 93.56,
+    "end": 94.08
+  },
+  {
+    "word": "Ghibli",
+    "start": 94.84,
+    "end": 95.24
+  },
+  {
+    "word": "could",
+    "start": 95.24,
+    "end": 95.46
+  },
+  {
+    "word": "say",
+    "start": 95.46,
+    "end": 95.7
+  },
+  {
+    "word": "no.",
+    "start": 95.7,
+    "end": 95.98
+  },
+  {
+    "word": "Even",
+    "start": 96.54,
+    "end": 96.9
+  },
+  {
+    "word": "then,",
+    "start": 96.9,
+    "end": 97.22
+  },
+  {
+    "word": "the",
+    "start": 97.46,
+    "end": 97.52
+  },
+  {
+    "word": "deal",
+    "start": 97.52,
+    "end": 97.78
+  },
+  {
+    "word": "covered",
+    "start": 97.78,
+    "end": 98.12
+  },
+  {
+    "word": "up",
+    "start": 98.12,
+    "end": 98.3
+  },
+  {
+    "word": "to",
+    "start": 98.3,
+    "end": 98.48
+  },
+  {
+    "word": "eight",
+    "start": 98.48,
+    "end": 98.74
+  },
+  {
+    "word": "films",
+    "start": 98.74,
+    "end": 99.22
+  },
+  {
+    "word": "and",
+    "start": 99.22,
+    "end": 99.46
+  },
+  {
+    "word": "skipped",
+    "start": 99.46,
+    "end": 99.8
+  },
+  {
+    "word": "Grave",
+    "start": 99.8,
+    "end": 100.32
+  },
+  {
+    "word": "of",
+    "start": 100.32,
+    "end": 100.4
+  },
+  {
+    "word": "the",
+    "start": 100.4,
+    "end": 100.54
+  },
+  {
+    "word": "Fireflies.",
+    "start": 100.54,
+    "end": 101.1
+  },
+  {
+    "word": "However,",
+    "start": 101.74000000000001,
+    "end": 102.34
+  },
+  {
+    "word": "let's",
+    "start": 102.8,
+    "end": 103.26
+  },
+  {
+    "word": "say",
+    "start": 103.26,
+    "end": 103.48
+  },
+  {
+    "word": "they",
+    "start": 103.48,
+    "end": 103.68
+  },
+  {
+    "word": "had",
+    "start": 103.68,
+    "end": 103.88
+  },
+  {
+    "word": "bought",
+    "start": 103.88,
+    "end": 104.14
+  },
+  {
+    "word": "the",
+    "start": 104.14,
+    "end": 104.38
+  },
+  {
+    "word": "studio.",
+    "start": 104.38,
+    "end": 104.8
+  },
+  {
+    "word": "There",
+    "start": 105.34,
+    "end": 105.56
+  },
+  {
+    "word": "wouldn't",
+    "start": 105.56,
+    "end": 105.84
+  },
+  {
+    "word": "be",
+    "start": 105.84,
+    "end": 106.02
+  },
+  {
+    "word": "any",
+    "start": 106.02,
+    "end": 106.18
+  },
+  {
+    "word": "need",
+    "start": 106.18,
+    "end": 106.46
+  },
+  {
+    "word": "to",
+    "start": 106.46,
+    "end": 106.6
+  },
+  {
+    "word": "skip",
+    "start": 106.6,
+    "end": 106.82
+  },
+  {
+    "word": "anything.",
+    "start": 106.82,
+    "end": 107.22
+  },
+  {
+    "word": "Think",
+    "start": 107.9,
+    "end": 108.14
+  },
+  {
+    "word": "about",
+    "start": 108.14,
+    "end": 108.42
+  },
+  {
+    "word": "it,",
+    "start": 108.42,
+    "end": 108.66
+  },
+  {
+    "word": "saying",
+    "start": 109.16,
+    "end": 109.42
+  },
+  {
+    "word": "no",
+    "start": 109.42,
+    "end": 109.74
+  },
+  {
+    "word": "would",
+    "start": 109.74,
+    "end": 109.94
+  },
+  {
+    "word": "mean",
+    "start": 109.94,
+    "end": 110.16
+  },
+  {
+    "word": "defying",
+    "start": 110.16,
+    "end": 110.68
+  },
+  {
+    "word": "your",
+    "start": 110.68,
+    "end": 110.92
+  },
+  {
+    "word": "boss.",
+    "start": 110.92,
+    "end": 111.24
+  },
+  {
+    "word": "Here's",
+    "start": 112.3,
+    "end": 112.84
+  },
+  {
+    "word": "my",
+    "start": 112.84,
+    "end": 112.98
+  },
+  {
+    "word": "honest",
+    "start": 112.98,
+    "end": 113.42
+  },
+  {
+    "word": "opinion,",
+    "start": 113.42,
+    "end": 113.86
+  },
+  {
+    "word": "and",
+    "start": 114.18,
+    "end": 114.32
+  },
+  {
+    "word": "its",
+    "start": 114.32,
+    "end": 114.48
+  },
+  {
+    "word": "speculation.",
+    "start": 114.48,
+    "end": 115.1
+  },
+  {
+    "word": "Two",
+    "start": 115.83,
+    "end": 116.14
+  },
+  {
+    "word": "things",
+    "start": 116.14,
+    "end": 116.64
+  },
+  {
+    "word": "would",
+    "start": 116.64,
+    "end": 116.82
+  },
+  {
+    "word": "be",
+    "start": 116.82,
+    "end": 116.98
+  },
+  {
+    "word": "at",
+    "start": 116.98,
+    "end": 117.12
+  },
+  {
+    "word": "risk.",
+    "start": 117.12,
+    "end": 117.46
+  },
+  {
+    "word": "First,",
+    "start": 118.04,
+    "end": 118.38
+  },
+  {
+    "word": "the",
+    "start": 118.88,
+    "end": 118.98
+  },
+  {
+    "word": "pace.",
+    "start": 118.98,
+    "end": 119.3
+  },
+  {
+    "word": "Ghibli",
+    "start": 120.2,
+    "end": 120.44
+  },
+  {
+    "word": "films",
+    "start": 120.44,
+    "end": 120.88
+  },
+  {
+    "word": "take",
+    "start": 120.88,
+    "end": 121.14
+  },
+  {
+    "word": "years",
+    "start": 121.14,
+    "end": 121.62
+  },
+  {
+    "word": "to",
+    "start": 121.62,
+    "end": 121.86
+  },
+  {
+    "word": "make,",
+    "start": 121.86,
+    "end": 122.1
+  },
+  {
+    "word": "and",
+    "start": 122.52,
+    "end": 122.8
+  },
+  {
+    "word": "a",
+    "start": 122.8,
+    "end": 122.94
+  },
+  {
+    "word": "corporate",
+    "start": 122.94,
+    "end": 123.26
+  },
+  {
+    "word": "parent",
+    "start": 123.26,
+    "end": 123.72
+  },
+  {
+    "word": "company",
+    "start": 123.72,
+    "end": 124.22
+  },
+  {
+    "word": "tends",
+    "start": 124.22,
+    "end": 124.58
+  },
+  {
+    "word": "to",
+    "start": 124.58,
+    "end": 124.8
+  },
+  {
+    "word": "run",
+    "start": 124.8,
+    "end": 125.04
+  },
+  {
+    "word": "on",
+    "start": 125.04,
+    "end": 125.18
+  },
+  {
+    "word": "release",
+    "start": 125.18,
+    "end": 125.54
+  },
+  {
+    "word": "calendars.",
+    "start": 125.54,
+    "end": 126.28
+  },
+  {
+    "word": "Second,",
+    "start": 127.02,
+    "end": 127.42
+  },
+  {
+    "word": "the",
+    "start": 127.8,
+    "end": 127.86
+  },
+  {
+    "word": "brand.",
+    "start": 127.86,
+    "end": 128.16
+  },
+  {
+    "word": "Ghibli",
+    "start": 128.86,
+    "end": 129.22
+  },
+  {
+    "word": "is",
+    "start": 129.22,
+    "end": 129.4
+  },
+  {
+    "word": "very",
+    "start": 129.4,
+    "end": 129.68
+  },
+  {
+    "word": "valuable",
+    "start": 129.68,
+    "end": 130.18
+  },
+  {
+    "word": "due",
+    "start": 130.18,
+    "end": 130.46
+  },
+  {
+    "word": "to",
+    "start": 130.46,
+    "end": 130.58
+  },
+  {
+    "word": "the",
+    "start": 130.58,
+    "end": 130.7
+  },
+  {
+    "word": "fact",
+    "start": 130.7,
+    "end": 131.02
+  },
+  {
+    "word": "that",
+    "start": 131.02,
+    "end": 131.22
+  },
+  {
+    "word": "it",
+    "start": 131.22,
+    "end": 131.34
+  },
+  {
+    "word": "isn't",
+    "start": 131.34,
+    "end": 131.76
+  },
+  {
+    "word": "Disney.",
+    "start": 131.76,
+    "end": 132.16
+  },
+  {
+    "word": "Absorb",
+    "start": 132.74,
+    "end": 133.2
+  },
+  {
+    "word": "it,",
+    "start": 133.2,
+    "end": 133.36
+  },
+  {
+    "word": "and",
+    "start": 133.64,
+    "end": 133.76
+  },
+  {
+    "word": "some",
+    "start": 133.76,
+    "end": 134.0
+  },
+  {
+    "word": "people",
+    "start": 134.0,
+    "end": 134.32
+  },
+  {
+    "word": "would",
+    "start": 134.32,
+    "end": 134.54
+  },
+  {
+    "word": "systematically",
+    "start": 134.54,
+    "end": 135.2
+  },
+  {
+    "word": "lose",
+    "start": 135.2,
+    "end": 135.7
+  },
+  {
+    "word": "interest",
+    "start": 135.7,
+    "end": 136.3
+  },
+  {
+    "word": "and",
+    "start": 136.3,
+    "end": 136.68
+  },
+  {
+    "word": "blur",
+    "start": 136.68,
+    "end": 136.96
+  },
+  {
+    "word": "the",
+    "start": 136.96,
+    "end": 137.22
+  },
+  {
+    "word": "very",
+    "start": 137.22,
+    "end": 137.5
+  },
+  {
+    "word": "thing",
+    "start": 137.5,
+    "end": 137.8
+  },
+  {
+    "word": "you",
+    "start": 137.8,
+    "end": 137.96
+  },
+  {
+    "word": "paid",
+    "start": 137.96,
+    "end": 138.22
+  },
+  {
+    "word": "for.",
+    "start": 138.22,
+    "end": 138.52
+  },
+  {
+    "word": "And",
+    "start": 139.07999999999998,
+    "end": 139.42
+  },
+  {
+    "word": "notice",
+    "start": 139.42,
+    "end": 139.72
+  },
+  {
+    "word": "what",
+    "start": 139.72,
+    "end": 140.02
+  },
+  {
+    "word": "the",
+    "start": 140.02,
+    "end": 140.18
+  },
+  {
+    "word": "1996",
+    "start": 140.18,
+    "end": 140.92
+  },
+  {
+    "word": "deal",
+    "start": 140.92,
+    "end": 141.76
+  },
+  {
+    "word": "didn't",
+    "start": 141.76,
+    "end": 142.22
+  },
+  {
+    "word": "include.",
+    "start": 142.22,
+    "end": 142.76
+  },
+  {
+    "word": "Merchandising,",
+    "start": 143.6,
+    "end": 144.28
+  },
+  {
+    "word": "like",
+    "start": 144.58,
+    "end": 144.76
+  },
+  {
+    "word": "toys.",
+    "start": 144.76,
+    "end": 145.12
+  },
+  {
+    "word": "Ownership",
+    "start": 145.88,
+    "end": 146.52
+  },
+  {
+    "word": "would",
+    "start": 146.52,
+    "end": 146.72
+  },
+  {
+    "word": "have",
+    "start": 146.72,
+    "end": 146.84
+  },
+  {
+    "word": "certainly",
+    "start": 146.84,
+    "end": 147.24
+  },
+  {
+    "word": "handed",
+    "start": 147.24,
+    "end": 147.66
+  },
+  {
+    "word": "Disney",
+    "start": 147.66,
+    "end": 148.12
+  },
+  {
+    "word": "exactly",
+    "start": 148.12,
+    "end": 148.66
+  },
+  {
+    "word": "that.",
+    "start": 148.66,
+    "end": 149.0
+  },
+  {
+    "word": "Now",
+    "start": 149.74,
+    "end": 149.96
+  },
+  {
+    "word": "the",
+    "start": 149.96,
+    "end": 150.24
+  },
+  {
+    "word": "best",
+    "start": 150.24,
+    "end": 150.6
+  },
+  {
+    "word": "case",
+    "start": 150.6,
+    "end": 150.84
+  },
+  {
+    "word": "scenario.",
+    "start": 150.84,
+    "end": 151.38
+  },
+  {
+    "word": "Disney's",
+    "start": 152.24,
+    "end": 152.76
+  },
+  {
+    "word": "reach",
+    "start": 152.76,
+    "end": 153.08
+  },
+  {
+    "word": "is",
+    "start": 153.08,
+    "end": 153.46
+  },
+  {
+    "word": "how",
+    "start": 153.46,
+    "end": 153.64
+  },
+  {
+    "word": "English",
+    "start": 153.64,
+    "end": 154.04
+  },
+  {
+    "word": "dubs",
+    "start": 154.04,
+    "end": 154.56
+  },
+  {
+    "word": "of",
+    "start": 154.56,
+    "end": 154.74
+  },
+  {
+    "word": "Ghibli",
+    "start": 154.74,
+    "end": 155.06
+  },
+  {
+    "word": "films",
+    "start": 155.06,
+    "end": 155.52
+  },
+  {
+    "word": "got",
+    "start": 155.52,
+    "end": 155.78
+  },
+  {
+    "word": "to",
+    "start": 155.78,
+    "end": 156.0
+  },
+  {
+    "word": "western",
+    "start": 156.0,
+    "end": 156.28
+  },
+  {
+    "word": "audiences.",
+    "start": 156.28,
+    "end": 156.9
+  },
+  {
+    "word": "Money",
+    "start": 157.78,
+    "end": 158.14
+  },
+  {
+    "word": "and",
+    "start": 158.14,
+    "end": 158.38
+  },
+  {
+    "word": "distribution",
+    "start": 158.38,
+    "end": 158.88
+  },
+  {
+    "word": "on",
+    "start": 158.88,
+    "end": 159.22
+  },
+  {
+    "word": "that",
+    "start": 159.22,
+    "end": 159.4
+  },
+  {
+    "word": "scale",
+    "start": 159.4,
+    "end": 159.74
+  },
+  {
+    "word": "could",
+    "start": 159.74,
+    "end": 159.98
+  },
+  {
+    "word": "have",
+    "start": 159.98,
+    "end": 160.14
+  },
+  {
+    "word": "meant",
+    "start": 160.14,
+    "end": 160.3
+  },
+  {
+    "word": "bigger",
+    "start": 160.3,
+    "end": 160.64
+  },
+  {
+    "word": "budgets",
+    "start": 160.64,
+    "end": 161.06
+  },
+  {
+    "word": "and",
+    "start": 161.06,
+    "end": 161.34
+  },
+  {
+    "word": "more",
+    "start": 161.34,
+    "end": 161.54
+  },
+  {
+    "word": "films.",
+    "start": 161.54,
+    "end": 162.0
+  },
+  {
+    "word": "The",
+    "start": 162.66,
+    "end": 162.82
+  },
+  {
+    "word": "risk",
+    "start": 162.82,
+    "end": 163.12
+  },
+  {
+    "word": "was",
+    "start": 163.12,
+    "end": 163.4
+  },
+  {
+    "word": "never",
+    "start": 163.4,
+    "end": 163.64
+  },
+  {
+    "word": "that",
+    "start": 163.64,
+    "end": 163.86
+  },
+  {
+    "word": "Disney",
+    "start": 163.86,
+    "end": 164.18
+  },
+  {
+    "word": "would",
+    "start": 164.18,
+    "end": 164.44
+  },
+  {
+    "word": "make",
+    "start": 164.44,
+    "end": 164.62
+  },
+  {
+    "word": "Ghibli",
+    "start": 164.62,
+    "end": 165.0
+  },
+  {
+    "word": "worse",
+    "start": 165.0,
+    "end": 165.34
+  },
+  {
+    "word": "on",
+    "start": 165.34,
+    "end": 165.58
+  },
+  {
+    "word": "purpose.",
+    "start": 165.58,
+    "end": 165.98
+  },
+  {
+    "word": "It's",
+    "start": 165.98,
+    "end": 166.82
+  },
+  {
+    "word": "that",
+    "start": 166.82,
+    "end": 167.0
+  },
+  {
+    "word": "one",
+    "start": 167.0,
+    "end": 167.3
+  },
+  {
+    "word": "company's",
+    "start": 167.3,
+    "end": 168.0
+  },
+  {
+    "word": "habits",
+    "start": 168.0,
+    "end": 168.34
+  },
+  {
+    "word": "would",
+    "start": 168.34,
+    "end": 168.6
+  },
+  {
+    "word": "slowly",
+    "start": 168.6,
+    "end": 169.0
+  },
+  {
+    "word": "become",
+    "start": 169.0,
+    "end": 169.54
+  },
+  {
+    "word": "Ghibli's",
+    "start": 169.54,
+    "end": 170.12
+  },
+  {
+    "word": "habits.",
+    "start": 170.12,
+    "end": 170.4
+  },
+  {
+    "word": "That's",
+    "start": 170.92,
+    "end": 171.28
+  },
+  {
+    "word": "inevitable.",
+    "start": 171.28,
+    "end": 171.6
+  },
+  {
+    "word": "That's",
+    "start": 172.38,
+    "end": 172.66
+  },
+  {
+    "word": "the",
+    "start": 172.66,
+    "end": 172.8
+  },
+  {
+    "word": "trade.",
+    "start": 172.8,
+    "end": 173.12
+  },
+  {
+    "word": "Reach",
+    "start": 173.7,
+    "end": 173.9
+  },
+  {
+    "word": "versus",
+    "start": 173.9,
+    "end": 174.58
+  },
+  {
+    "word": "control.",
+    "start": 174.58,
+    "end": 175.24
+  },
+  {
+    "word": "But",
+    "start": 176.04,
+    "end": 176.24
+  },
+  {
+    "word": "Ghibli",
+    "start": 176.24,
+    "end": 176.52
+  },
+  {
+    "word": "did",
+    "start": 176.52,
+    "end": 176.78
+  },
+  {
+    "word": "get",
+    "start": 176.78,
+    "end": 176.98
+  },
+  {
+    "word": "a",
+    "start": 176.98,
+    "end": 177.18
+  },
+  {
+    "word": "new",
+    "start": 177.18,
+    "end": 177.3
+  },
+  {
+    "word": "owner",
+    "start": 177.3,
+    "end": 177.6
+  },
+  {
+    "word": "anyway.",
+    "start": 177.6,
+    "end": 178.02
+  },
+  {
+    "word": "Not",
+    "start": 178.54,
+    "end": 178.74
+  },
+  {
+    "word": "Disney.",
+    "start": 178.74,
+    "end": 179.1
+  },
+  {
+    "word": "In",
+    "start": 179.76,
+    "end": 179.94
+  },
+  {
+    "word": "2023,",
+    "start": 179.94,
+    "end": 180.64
+  },
+  {
+    "word": "Nippon",
+    "start": 181.28,
+    "end": 181.6
+  },
+  {
+    "word": "Television",
+    "start": 181.6,
+    "end": 182.08
+  },
+  {
+    "word": "took",
+    "start": 182.08,
+    "end": 182.5
+  },
+  {
+    "word": "42",
+    "start": 182.5,
+    "end": 183.1
+  },
+  {
+    "word": ".3%,",
+    "start": 183.1,
+    "end": 184.36
+  },
+  {
+    "word": "making",
+    "start": 184.36,
+    "end": 185.08
+  },
+  {
+    "word": "Ghibli",
+    "start": 185.08,
+    "end": 185.56
+  },
+  {
+    "word": "its",
+    "start": 185.56,
+    "end": 185.86
+  },
+  {
+    "word": "subsidiary.",
+    "start": 185.86,
+    "end": 186.56
+  },
+  {
+    "word": "The",
+    "start": 187.26,
+    "end": 187.48
+  },
+  {
+    "word": "reason?",
+    "start": 187.48,
+    "end": 187.82
+  },
+  {
+    "word": "Ghibli",
+    "start": 188.26,
+    "end": 188.64
+  },
+  {
+    "word": "hadn't",
+    "start": 188.64,
+    "end": 189.02
+  },
+  {
+    "word": "found",
+    "start": 189.02,
+    "end": 189.36
+  },
+  {
+    "word": "a",
+    "start": 189.36,
+    "end": 189.56
+  },
+  {
+    "word": "successor",
+    "start": 189.56,
+    "end": 190.06
+  },
+  {
+    "word": "to",
+    "start": 190.06,
+    "end": 190.32
+  },
+  {
+    "word": "Miyazaki.",
+    "start": 190.32,
+    "end": 190.86
+  },
+  {
+    "word": "Based",
+    "start": 191.36,
+    "end": 191.68
+  },
+  {
+    "word": "on",
+    "start": 191.68,
+    "end": 192.0
+  },
+  {
+    "word": "the",
+    "start": 192.0,
+    "end": 192.1
+  },
+  {
+    "word": "evidence,",
+    "start": 192.1,
+    "end": 192.44
+  },
+  {
+    "word": "it's",
+    "start": 192.7,
+    "end": 192.8
+  },
+  {
+    "word": "clear",
+    "start": 192.8,
+    "end": 193.1
+  },
+  {
+    "word": "that",
+    "start": 193.1,
+    "end": 193.38
+  },
+  {
+    "word": "the",
+    "start": 193.38,
+    "end": 193.5
+  },
+  {
+    "word": "real",
+    "start": 193.5,
+    "end": 193.78
+  },
+  {
+    "word": "threat",
+    "start": 193.78,
+    "end": 194.18
+  },
+  {
+    "word": "to",
+    "start": 194.18,
+    "end": 194.38
+  },
+  {
+    "word": "Ghibli's",
+    "start": 194.38,
+    "end": 194.86
+  },
+  {
+    "word": "independence",
+    "start": 194.86,
+    "end": 195.36
+  },
+  {
+    "word": "was",
+    "start": 195.36,
+    "end": 195.78
+  },
+  {
+    "word": "never",
+    "start": 195.78,
+    "end": 196.1
+  },
+  {
+    "word": "Disney.",
+    "start": 196.1,
+    "end": 196.48
+  },
+  {
+    "word": "It",
+    "start": 197.12,
+    "end": 197.24
+  },
+  {
+    "word": "was",
+    "start": 197.24,
+    "end": 197.44
+  },
+  {
+    "word": "time.",
+    "start": 197.44,
+    "end": 197.8
+  }
+]
